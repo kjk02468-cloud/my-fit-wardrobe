@@ -68,3 +68,7 @@ footer{background:#eae5df;border-top:1px solid #e1d9d0;display:flex;align-items:
 html,body{max-width:100%;overflow-x:clip}
 /* 착장 기록 팝업: 체크박스가 입력칸 규칙을 받아 거대해지던 문제 수정 */
 .dialog .log-item-choices input[type='checkbox']{display:block;width:20px;height:20px;padding:0;margin:0;border:0;position:absolute;top:6px;right:6px;z-index:1}
+/* 착장 기록 팝업: 카테고리 필터 */
+.log-filters{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;margin-bottom:10px;-webkit-overflow-scrolling:touch}
+.log-item-choices label[hidden]{display:none}
+.log-selected-count{font-size:11px;color:#8a7c6d;margin-left:4px}
