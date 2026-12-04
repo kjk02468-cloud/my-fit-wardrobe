@@ -60,3 +60,9 @@ footer{background:#eae5df;border-top:1px solid #e1d9d0;display:flex;align-items:
 @media(max-width:1100px){.styling-workspace{grid-template-columns:240px minmax(0,1fr)}.outfit-result-grid.model-results{gap:12px}.model-outfit-card>.own-outfit-board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:790px){.styling-workspace{grid-template-columns:1fr}.model-outfit-card>.own-outfit-board{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:550px){.outfit-result-grid.model-results{grid-template-columns:1fr;gap:28px}#hero-own-board.has-model{height:460px}.model-outfit-card>.own-outfit-board .board-tile img{height:66px}.model-look-dialog .own-outfit-board{grid-template-columns:repeat(2,minmax(0,1fr))}.model-look-dialog h2{font-size:21px}.model-detail-photo{max-height:68vh}}
+
+/* 모바일 가로 넘침 수정: 그리드 칸이 내용(필터 줄) 길이만큼 늘어나지 않게 */
+.home-lower>*{min-width:0}
+@media(max-width:1050px){.home-lower{grid-template-columns:minmax(0,1fr)}}
+/* 보조 안전장치: 혹시 다른 요소가 넘쳐도 페이지 전체가 옆으로 밀리지 않게 */
+html,body{max-width:100%;overflow-x:clip}
