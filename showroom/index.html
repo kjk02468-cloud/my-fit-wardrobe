@@ -80,6 +80,17 @@ body.mp #mpPanel{display:block}#mpPanel .hd{display:flex;justify-content:space-b
 #mpChat{display:flex;gap:6px}#mpChat input{min-height:36px;font-size:16px}
 #mpChat button,#mpPanel .hd button{white-space:nowrap}
 @media(max-width:600px){#mpPanel{top:96px;bottom:auto;left:10px;width:calc(100vw - 20px)}#mpLog{max-height:72px}}
+/* 모바일 조작 개선(2026-12-04): 큰 '걷기 시작' 버튼, 걷는 동안 UI 정리, 손가락 자리에 생기는 조이스틱 */
+#goWalk,#exitWalk{display:none;position:fixed;z-index:7;border:1px solid var(--brass);background:rgba(20,20,19,.88);color:var(--ink);font:700 16px "Noto Sans KR",sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
+body.touch #goWalk{display:block;left:50%;bottom:84px;transform:translateX(-50%);min-height:52px;padding:0 28px;border-radius:26px;box-shadow:0 4px 18px rgba(0,0,0,.5)}
+body.touch.walking #goWalk,body.touch.ootd #goWalk,body.touch.mp #goWalk{display:none}
+body.touch.walking #exitWalk{display:block;top:12px;right:12px;min-height:46px;padding:0 18px;border-radius:23px;font-size:15px}
+body.touch.walking .rail,body.touch.walking .plate,body.touch.walking .side,body.touch.walking #hint{display:none}
+body.touch.walking #card{bottom:22px}
+body.walking.touch #joy{display:block;opacity:.4;left:0;top:0;bottom:auto;width:132px;height:132px;margin:-66px 0 0 -66px;pointer-events:none;transition:opacity .12s}
+body.walking.touch #joy.on{opacity:1}body.walking.touch #joyKnob{width:56px;height:56px;margin:-28px 0 0 -28px}
+@media(max-width:600px){.plate p{display:none}.plate{padding:8px 12px}}
+body.capture #goWalk,body.capture #exitWalk{display:none!important}
 body.capture #mpPanel,body.capture #mpJoin,
 body.capture #ootdBar,body.capture #shot,
 body.capture .plate,body.capture .rail,body.capture .side,body.capture #hint,body.capture #guide{display:none!important}
@@ -117,7 +128,8 @@ body.capture .plate,body.capture .rail,body.capture .side,body.capture #hint,bod
 <div id="shot" hidden role="dialog" aria-label="OOTD 사진"><div class="card"><img alt="촬영한 OOTD 사진"><p>코디는 오른쪽 '코디 입히기'에서 바꾼 뒤 다시 촬영하세요.</p><div class="row"><a class="btn" href="#" download>이미지 저장</a><button class="btn" id="shotClose">닫기</button></div><p class="small">Claude 미리보기 창에서는 저장이 막힐 수 있습니다. MY FIT 사이트에서는 바로 저장됩니다.</p></div></div>
 <div id="cross" aria-hidden="true"></div>
 <div id="joy" aria-hidden="true"><div id="joyKnob"></div></div>
-<div id="touchtip" hidden>왼쪽 원을 밀면 이동 · 화면을 끌면 둘러보기 · 바닥을 톡 치면 그곳으로 걸어가요</div>
+<button id="goWalk" type="button">걷기 시작</button><button id="exitWalk" type="button">나가기</button>
+<div id="touchtip" hidden>왼쪽 화면을 밀면 이동 · 오른쪽 화면을 밀면 둘러보기 · 톡 치면 그곳으로 걸어가요(옷은 정보 카드)</div>
 <div id="locktip" hidden>화면을 클릭하면 마우스로 시선을 돌릴 수 있습니다 · 이동 W A S D / 방향키 · 달리기 Shift · 옷을 조준하고 클릭하면 정보 · 해제 Esc</div>
 <div id="hint">둘러보기: 드래그 회전 · 휠 확대 · 옷에 마우스를 올리면 이름, 클릭하면 정보·입어보기 | 걷기: 마우스 시선 · W A S D/방향키 이동 · Shift 달리기 · Esc 해제</div>
 <nav class="rail" aria-label="카메라">
@@ -990,38 +1002,43 @@ const MOVE_KEYS = new Set(['KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown
 addEventListener('keydown', e => { if (walk.on && MOVE_KEYS.has(e.code)) { walk.keys.add(e.code); e.preventDefault(); } if (e.code === 'Escape' && walk.on && !walk.locked) setWalk(false); });
 addEventListener('keyup', e => walk.keys.delete(e.code));
 addEventListener('blur', () => walk.keys.clear());
-// 터치: 왼쪽 아래 조이스틱 = 이동, 나머지 드래그 = 시선
+// 모바일(키보드 없음): 왼쪽 절반을 밀면 이동(손가락 자리에 조이스틱이 생김) · 오른쪽 절반을 밀면 둘러보기 · 톡 치면 옷 정보 / 그 자리로 걷기
 let look = null;
-// 모바일(키보드 없음): 왼쪽 아래 원 = 이동 조이스틱, 화면 드래그 = 시선, 바닥을 톡 = 그 자리로 걸어감
 const IS_TOUCH = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
 document.body.classList.toggle('touch', IS_TOUCH);
-const joyEl = document.getElementById('joy'), knob = document.getElementById('joyKnob');
-const setKnob = (dx, dy) => { knob.style.transform = `translate(${dx * 38}px, ${dy * 38}px)`; };
-joyEl.addEventListener('pointerdown', e => { const r = joyEl.getBoundingClientRect(); walk.joy = { id: e.pointerId, x: r.left + r.width / 2, y: r.top + r.height / 2, dx: 0, dy: 0 }; walk.goal = null; joyEl.setPointerCapture(e.pointerId); e.preventDefault(); });
-joyEl.addEventListener('pointermove', e => { const j = walk.joy; if (!j || e.pointerId !== j.id) return; let dx = (e.clientX - j.x) / 46, dy = (e.clientY - j.y) / 46; const l = Math.hypot(dx, dy); if (l > 1) { dx /= l; dy /= l; } j.dx = dx; j.dy = dy; setKnob(dx, dy); });
-const joyEnd = e => { if (walk.joy && e.pointerId === walk.joy.id) { walk.joy = null; setKnob(0, 0); } };
-joyEl.addEventListener('pointerup', joyEnd); joyEl.addEventListener('pointercancel', joyEnd);
+if (IS_TOUCH || matchMedia('(max-width:600px)').matches) document.querySelector('.side')?.removeAttribute('open');
+const joyEl = document.getElementById('joy'), knob = document.getElementById('joyKnob'), JOY_R = 52;
+const setKnob = (dx, dy) => { knob.style.transform = `translate(${dx * JOY_R * .8}px, ${dy * JOY_R * .8}px)`; };
+const joyHome = () => { joyEl.style.left = '98px'; joyEl.style.top = (innerHeight - 120) + 'px'; joyEl.classList.remove('on'); setKnob(0, 0); };
+addEventListener('resize', joyHome); joyHome();
+const hideTouchTip = () => { document.getElementById('touchtip').hidden = true; };
+document.getElementById('goWalk').addEventListener('click', () => setWalk(true));
+document.getElementById('exitWalk').addEventListener('click', () => setWalk(false));
 const floorPlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), _hit = new THREE.Vector3();
 canvas.addEventListener('pointerdown', e => {
   if (!walk.on || e.pointerType === 'mouse') return;
-  look = { id: e.pointerId, x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY, t: performance.now() };
+  const mv = e.clientX < innerWidth * .5 && !walk.joy;
+  look = { id: e.pointerId, x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY, t: performance.now(), move: mv };
+  if (mv) { walk.joy = { id: e.pointerId, x: e.clientX, y: e.clientY, dx: 0, dy: 0 }; walk.goal = null; joyEl.style.left = e.clientX + 'px'; joyEl.style.top = e.clientY + 'px'; joyEl.classList.add('on'); }
+  hideTouchTip();
   canvas.setPointerCapture(e.pointerId);
 });
 canvas.addEventListener('pointermove', e => {
-  if (walk.joy && e.pointerId === walk.joy.id) { walk.joy.dx = Math.max(-1, Math.min(1, (e.clientX - walk.joy.x) / 60)); walk.joy.dy = Math.max(-1, Math.min(1, (e.clientY - walk.joy.y) / 60)); }
-  else if (look && e.pointerId === look.id) { walk.yaw -= (e.clientX - look.x) * .005; walk.pitch = Math.max(-1.2, Math.min(1.2, walk.pitch - (e.clientY - look.y) * .005)); look.x = e.clientX; look.y = e.clientY; }
+  const j = walk.joy;
+  if (j && e.pointerId === j.id) { let dx = (e.clientX - j.x) / JOY_R, dy = (e.clientY - j.y) / JOY_R; const l = Math.hypot(dx, dy); if (l > 1) { dx /= l; dy /= l; } j.dx = dx; j.dy = dy; setKnob(dx, dy); }
+  else if (look && e.pointerId === look.id && !look.move) { walk.yaw -= (e.clientX - look.x) * .006; walk.pitch = Math.max(-1.2, Math.min(1.2, walk.pitch - (e.clientY - look.y) * .006)); look.x = e.clientX; look.y = e.clientY; }
 });
-canvas.addEventListener('pointerup', e => {
-  if (look && e.pointerId === look.id) {
-    if (Math.hypot(e.clientX - look.sx, e.clientY - look.sy) < 10 && performance.now() - look.t < 350) {   // 톡: 옷이면 정보 카드, 바닥이면 그 자리로 걸어가기
-      const hitIt = pick(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1, 4);
-      if (hitIt) { openCard(hitIt); look = null; return; }
-      ndc.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); ray.setFromCamera(ndc, camera); ray.far = 40;
-      if (ray.ray.intersectPlane(floorPlane, _hit) && _hit.distanceTo(camera.position) < 14) walk.goal = { x: _hit.x, z: _hit.z, t: performance.now() };
-    }
-    look = null;
-  }
-});
+const endTouch = e => {
+  if (walk.joy && e.pointerId === walk.joy.id) { walk.joy = null; joyHome(); }
+  if (!look || e.pointerId !== look.id) return;
+  const tap = e.type === 'pointerup' && Math.hypot(e.clientX - look.sx, e.clientY - look.sy) < 12 && performance.now() - look.t < 350;
+  look = null; if (!tap) return;
+  const nx = e.clientX / innerWidth * 2 - 1, ny = -(e.clientY / innerHeight) * 2 + 1;   // 톡: 옷이면 정보 카드, 바닥이면 그 자리로 걸어가기
+  const hitIt = pick(nx, ny, 4); if (hitIt) { openCard(hitIt); return; }
+  ndc.set(nx, ny); ray.setFromCamera(ndc, camera); ray.far = 40;
+  if (ray.ray.intersectPlane(floorPlane, _hit) && _hit.distanceTo(camera.position) < 14) walk.goal = { x: _hit.x, z: _hit.z, t: performance.now() };
+};
+canvas.addEventListener('pointerup', endTouch); canvas.addEventListener('pointercancel', endTouch);
 function blocked(x, z) {                                  // 원(반지름 0.28 m) vs 축정렬 사각형
   for (const [x0, z0, x1, z1] of SOLIDS) { const cx = Math.max(x0, Math.min(x, x1)), cz = Math.max(z0, Math.min(z, z1)); if ((x - cx) ** 2 + (z - cz) ** 2 < RADIUS * RADIUS) return true; }
   return x < .2 || x > EL.cab.x1 || z < .2 || z > W - .2;
@@ -1036,7 +1053,7 @@ function walkStep(dt) {
     if (dist < .3 || performance.now() - g.t > 15000) walk.goal = null;
     else { const ty = Math.atan2(-ddx, -ddz); let dy_ = ty - walk.yaw; dy_ = Math.atan2(Math.sin(dy_), Math.cos(dy_)); walk.yaw += dy_ * Math.min(1, dt * 6); f = Math.abs(dy_) < .9 ? Math.min(1, dist) : 0; }
   }
-  const len = Math.hypot(f, s) || 1, run = K.has('ShiftLeft') || K.has('ShiftRight') ? 2.2 : 1;
+  const len = Math.hypot(f, s) || 1, run = K.has('ShiftLeft') || K.has('ShiftRight') ? 2.2 : (j && Math.hypot(j.dx, j.dy) > .96 ? 1.8 : 1);
   const sp = 1.5 * run * dt / Math.max(1, len);
   const dx = (-Math.sin(walk.yaw) * f + Math.cos(walk.yaw) * s) * sp, dz = (-Math.cos(walk.yaw) * f - Math.sin(walk.yaw) * s) * sp;
   const p = camera.position;
