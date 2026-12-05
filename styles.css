@@ -115,3 +115,8 @@ html,body{max-width:100%;overflow-x:clip}
 .own-outfit-card .flat-piece strong{display:none}.own-outfit-card .flat-piece img{inset:0;height:100%}
 @media(min-width:1051px){.own-outfit-card .flatlay-board{padding:36px 8px 8px;gap:4px}}
 @media(min-width:1051px){.own-outfit-card .flatlay-board{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr .42fr;grid-template-areas:"outer top" "bottom shoes" "add add"}.own-outfit-card .flatlay-board.no-outer{grid-template-rows:1fr .8fr;grid-template-areas:"top bottom" "shoes add"}.own-outfit-card .flat-addons{grid-template-columns:repeat(4,minmax(0,1fr))}.own-outfit-card .flatlay-board.no-outer .flat-addons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 3차: 자동 누끼·색 분석, 백업 공유 */
+.auto-analyze{display:flex;flex-direction:column;gap:6px;margin:10px 0 4px}.auto-analyze .button-outline{width:100%;height:42px;font-size:12px}.auto-analyze .button-outline:disabled{opacity:.55;cursor:progress}.auto-analyze p{margin:0;font-size:11px;line-height:1.6;color:#81766d}
+.cutout-preview{background:repeating-conic-gradient(#ece8e2 0 25%,#f8f6f2 0 50%) 0 0/18px 18px}
+.cutout-badge{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);background:#fff;border-radius:999px;padding:4px 11px;font-size:11px;color:#2e7d4f;box-shadow:0 2px 8px #0001}
+.collection-info{flex-wrap:wrap}#share-data{font-size:12px;letter-spacing:0;border-bottom:1px solid #a89b8d;padding-bottom:3px}
