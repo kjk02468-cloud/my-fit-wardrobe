@@ -2755,6 +2755,3320 @@
       ],
       "fragrance": "item-20261103-tamdao",
       "image": "./assets/curated-look-60-neckdown-v3.webp"
+    },
+    {
+      "id": "edit-61",
+      "title": "코트 안에 셔츠, 니트, 타이",
+      "group": "office",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "니트 위로 깃과 매듭만 보여주세요.",
+      "reason": "흰 셔츠와 검정 타이를 회색 니트가 덮어서 정장보다 부드러워요. 바지까지 회색이라 코트를 벗어도 단정해요.",
+      "tip": "셔츠 깃은 니트 밖으로 빼고, 타이는 매듭만 보이게 짧게 정리하세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-18-stucoat",
+          "name": "STU 핸드 스티치 더블 코트 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "9ea06587"
+        },
+        {
+          "id": "item-20261102-white-shirt",
+          "name": "화이트 포켓 셔츠 (브랜드 미상)",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "5ded0982"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        },
+        {
+          "id": "item-20261103-black-tie",
+          "name": "블랙 솔리드 슬림 넥타이",
+          "brand": "브랜드 미상",
+          "cat": "accessory",
+          "color": "black",
+          "imageKey": "bae77f1d"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-61-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 캐주얼 정장 겨울 룩",
+        "url": "https://www.gqkorea.co.kr/?p=356945"
+      }
+    },
+    {
+      "id": "edit-62",
+      "title": "타이에 흑청",
+      "group": "date",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "타이에 흑청, 은근히 잘 어울려요.",
+      "reason": "단정한 셔츠와 타이에 흑청을 받치면 힘을 뺀 느낌이 나요. 구두가 검정이라 데님이어도 가벼워 보이지 않아요.",
+      "tip": "데님은 끌리지 않게 구두 위에 살짝 얹히는 길이로 맞추고 셔츠 밑단은 넣어 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-17-beltedcoat",
+          "name": "우영미 벨티드 울 코트 블랙",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "6174e449"
+        },
+        {
+          "id": "item-20261102-white-shirt",
+          "name": "화이트 포켓 셔츠 (브랜드 미상)",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "5ded0982"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        },
+        {
+          "id": "item-20261103-black-tie",
+          "name": "블랙 솔리드 슬림 넥타이",
+          "brand": "브랜드 미상",
+          "cat": "accessory",
+          "color": "black",
+          "imageKey": "bae77f1d"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-62-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 캐주얼 정장 겨울 룩",
+        "url": "https://www.gqkorea.co.kr/?p=356945"
+      }
+    },
+    {
+      "id": "edit-63",
+      "title": "카키 코트와 회색 니트 출근",
+      "group": "office",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "카키, 회색, 베이지면 월요일이 쉬워요.",
+      "reason": "카키 코트 안을 회색과 베이지로만 채워 색이 부딪히지 않아요. 갈색 로퍼가 코트의 따뜻한 색을 이어받아요.",
+      "tip": "옥스포드 셔츠 깃을 니트 밖으로 조금만 꺼내세요. 비나 눈이 오면 로퍼 대신 닥터마틴이 나아요.",
+      "pieces": [
+        {
+          "id": "item-20261029-11-balmacaan",
+          "name": "언더마이카 리전 02 발마칸 오버사이즈 울 코트 카키",
+          "brand": "UNDERMYCAR",
+          "cat": "outer",
+          "color": "green",
+          "imageKey": "13bc9e78"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261029-15-beigepants",
+          "name": "우영미 23SS 베이지 셋업 팬츠",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "beige",
+          "imageKey": "850341ad"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-le-labo",
+      "image": "./assets/curated-look-63-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 롱코트 공식 5",
+        "url": "https://www.gqkorea.co.kr/?p=345194"
+      }
+    },
+    {
+      "id": "edit-64",
+      "title": "검정 코트 속 베이지와 갈색",
+      "group": "date",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "코트를 벗었을 때가 더 예쁜 조합이에요.",
+      "reason": "검정 코트를 열면 베이지 니트와 갈색 데님이 보여 분위기가 따뜻해져요. 신발까지 갈색으로 맞춰 아래쪽이 이어져요.",
+      "tip": "니트 밑단은 접어 넣지 말고 자연스럽게 두세요. 스웨이드 로퍼는 마른 날에 신는 게 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261029-18-stucoat",
+          "name": "STU 핸드 스티치 더블 코트 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "9ea06587"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261103-margiela",
+          "name": "메종 마르지엘라 베이지 울 알파카 크루넥 니트",
+          "brand": "Maison Margiela",
+          "cat": "top",
+          "color": "beige",
+          "imageKey": "b89fc5e5"
+        },
+        {
+          "id": "item-20261102-hecommends",
+          "name": "헤코멘즈 롱 와이드 브라운 데님 팬츠",
+          "brand": "HECOMMENDS",
+          "cat": "bottom",
+          "color": "brown",
+          "imageKey": "087091db"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261103-givenchy"
+      ],
+      "fragrance": "item-20261103-tamdao",
+      "image": "./assets/curated-look-64-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 캐주얼 정장 겨울 룩",
+        "url": "https://www.gqkorea.co.kr/?p=356945"
+      }
+    },
+    {
+      "id": "edit-65",
+      "title": "니트 대신 가디건",
+      "group": "office",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "셔츠 위에 가디건, 사무실에서 벗기 편해요.",
+      "reason": "흰 셔츠와 검정 가디건은 대비가 또렷해서 코트 안에서도 얼굴이 밝아 보여요. 꽈배기 짜임이 밋밋함을 덜어줘요.",
+      "tip": "가디건은 맨 아래 단추 하나를 풀어 두면 편해 보여요. 실내가 더우면 가디건만 벗으세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-17-beltedcoat",
+          "name": "우영미 벨티드 울 코트 블랙",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "6174e449"
+        },
+        {
+          "id": "item-20261103-ceindre-shirt",
+          "name": "세인드 소프트 히든 포켓 루즈핏 셔츠 화이트 Free",
+          "brand": "CEINDRE",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "f59ce85e"
+        },
+        {
+          "id": "item-20261114-polo-cable-cardigan",
+          "name": "폴로 랄프 로렌 케이블 니트 가디건 블랙 (여성 XL)",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "29338206"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-le-labo",
+      "image": "./assets/curated-look-65-flat-v1.webp",
+      "idea": {
+        "name": "Ape to Gentleman · 겨울 겹쳐 입기",
+        "url": "https://www.apetogentleman.com/new-rules-winter-layering/"
+      }
+    },
+    {
+      "id": "edit-66",
+      "title": "카키 코트, 검정 가디건, 흑청",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "셔츠 한 장만 하얗게 남겼어요.",
+      "reason": "어두운 옷 사이에 흰 셔츠만 보여서 깔끔해요. 카키 코트가 검정 일색이 되는 걸 막아줘요.",
+      "tip": "코트는 열고 가디건은 잠가 입으세요. 셔츠 밑단은 가디건보다 길게 나오지 않게 넣어 주세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-11-balmacaan",
+          "name": "언더마이카 리전 02 발마칸 오버사이즈 울 코트 카키",
+          "brand": "UNDERMYCAR",
+          "cat": "outer",
+          "color": "green",
+          "imageKey": "13bc9e78"
+        },
+        {
+          "id": "item-20261102-white-shirt",
+          "name": "화이트 포켓 셔츠 (브랜드 미상)",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "5ded0982"
+        },
+        {
+          "id": "item-20261114-polo-cable-cardigan",
+          "name": "폴로 랄프 로렌 케이블 니트 가디건 블랙 (여성 XL)",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "29338206"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-tamdao",
+      "image": "./assets/curated-look-66-flat-v1.webp",
+      "idea": {
+        "name": "Ape to Gentleman · 겨울 겹쳐 입기",
+        "url": "https://www.apetogentleman.com/new-rules-winter-layering/"
+      }
+    },
+    {
+      "id": "edit-67",
+      "title": "검정 코트에 찢어진 갈색 데님",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "코트가 반듯하니 바지는 거칠게.",
+      "reason": "단정한 더블 코트와 거친 데님을 섞으면 차려입은 티가 덜 나요. 회색 니트가 둘 사이를 조용히 이어줘요.",
+      "tip": "데님에 구멍이 있어 바람이 들어와요. 오래 걷는 날보다 실내 약속이 많은 날에 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-18-stucoat",
+          "name": "STU 핸드 스티치 더블 코트 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "9ea06587"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261102-yournus-balloon",
+          "name": "어쿠 블렌디드 빈티지 데미지 워싱 와이드 데님 팬츠 브라운",
+          "brand": "어쿠 / ACOU",
+          "cat": "bottom",
+          "color": "brown",
+          "imageKey": "f8f2636f"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-67-flat-v1.webp"
+    },
+    {
+      "id": "edit-68",
+      "title": "회색 니트와 베이지 바지",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "검정 코트에 운동화, 주말 외출용.",
+      "reason": "베이지 바지가 검정 코트의 무게를 덜고 회색 니트가 중간 톤을 맡아요. 운동화를 신어 오래 걸어도 편해요.",
+      "tip": "바지 밑단이 운동화 위에서 한 번만 접히게 맞추면 다리가 길어 보여요.",
+      "pieces": [
+        {
+          "id": "item-20261029-17-beltedcoat",
+          "name": "우영미 벨티드 울 코트 블랙",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "6174e449"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261029-15-beigepants",
+          "name": "우영미 23SS 베이지 셋업 팬츠",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "beige",
+          "imageKey": "850341ad"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-68-flat-v1.webp"
+    },
+    {
+      "id": "edit-69",
+      "title": "긴 코트 아래 카고 바지",
+      "group": "street",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "위는 코트, 아래는 카고로 편하게.",
+      "reason": "길고 넓은 코트에 주머니 많은 카고를 받쳐 활동적인 느낌이에요. 회색 니트로 안쪽은 단순하게 뒀어요.",
+      "tip": "코트 단추를 열고 걸으면 바지 모양이 보여요. 모자는 검정으로 통일하세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-11-balmacaan",
+          "name": "언더마이카 리전 02 발마칸 오버사이즈 울 코트 카키",
+          "brand": "UNDERMYCAR",
+          "cat": "outer",
+          "color": "green",
+          "imageKey": "13bc9e78"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261114-woo-cargo",
+          "name": "우영미 22SS 블랙 벨트 디테일 카고 팬츠 (50)",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "black",
+          "imageKey": "1185a925"
+        },
+        {
+          "id": "item-20261025-02-track",
+          "name": "발렌시아가 트랙 스니커즈 블랙 (43)",
+          "brand": "BALENCIAGA / 발렌시아가",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "5d391492"
+        }
+      ],
+      "addons": [
+        "item-20261103-cap",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-69-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 롱코트 공식 5",
+        "url": "https://www.gqkorea.co.kr/?p=345194"
+      }
+    },
+    {
+      "id": "edit-70",
+      "title": "더블 코트 위로 나온 밝은 후드",
+      "group": "street",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "후드 모자는 코트 깃 밖으로 꺼내세요.",
+      "reason": "어두운 코트에 밝은 후드를 넣으면 얼굴 쪽이 환해져요. 은색이 섞인 운동화가 후드의 밝은 색을 받아줘요.",
+      "tip": "후드 모자를 코트 깃 위로 충분히 꺼내고 코트는 열어 두세요. 목이 눌리지 않아 편해요.",
+      "pieces": [
+        {
+          "id": "item-20261029-18-stucoat",
+          "name": "STU 핸드 스티치 더블 코트 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "9ea06587"
+        },
+        {
+          "id": "item-20261103-iab",
+          "name": "아이앱 스튜디오 로고 후드 오트밀",
+          "brand": "IAB STUDIO",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "d71df125"
+        },
+        {
+          "id": "item-20261114-woo-cargo",
+          "name": "우영미 22SS 블랙 벨트 디테일 카고 팬츠 (50)",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "black",
+          "imageKey": "1185a925"
+        },
+        {
+          "id": "item-20261103-shox",
+          "name": "나이키 샥스 R4 블랙 메탈릭 실버",
+          "brand": "NIKE",
+          "cat": "shoes",
+          "color": "silver",
+          "imageKey": "cc82d905"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-70-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 롱코트 공식 5",
+        "url": "https://www.gqkorea.co.kr/?p=345194"
+      }
+    },
+    {
+      "id": "edit-71",
+      "title": "벨티드 코트와 밝은 후드",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "웜그레이 바지라 후드도 차분해 보여요.",
+      "reason": "밝은 후드와 웜그레이 바지가 비슷한 톤이라 후드인데도 정돈돼 보여요. 검정 코트가 테두리처럼 잡아줘요.",
+      "tip": "바지가 넓으니 후드 밑단은 허리에서 멈추게 정리하고 코트는 열어 두세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-17-beltedcoat",
+          "name": "우영미 벨티드 울 코트 블랙",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "6174e449"
+        },
+        {
+          "id": "item-20261103-iab",
+          "name": "아이앱 스튜디오 로고 후드 오트밀",
+          "brand": "IAB STUDIO",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "d71df125"
+        },
+        {
+          "id": "item-20261103-ceindre-pants",
+          "name": "세인드 사이드 턱 와이드 커브 슬랙스 웜그레이 L",
+          "brand": "CEINDRE",
+          "cat": "bottom",
+          "color": "gray",
+          "imageKey": "2d1b37f8"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-bibiang",
+      "image": "./assets/curated-look-71-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 롱코트 공식 5",
+        "url": "https://www.gqkorea.co.kr/?p=345194"
+      }
+    },
+    {
+      "id": "edit-72",
+      "title": "카키 코트에 검정 후드",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "동네 약속이면 이걸로 충분해요.",
+      "reason": "검정 후드와 흑청은 실패가 적은 조합이고 카키 코트가 색을 하나 더해줘요. 올리브색 운동화가 코트와 이어져요.",
+      "tip": "후드 끈은 안으로 넣어 깔끔하게 두고 모자는 검정 볼캡으로 마무리하세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-11-balmacaan",
+          "name": "언더마이카 리전 02 발마칸 오버사이즈 울 코트 카키",
+          "brand": "UNDERMYCAR",
+          "cat": "outer",
+          "color": "green",
+          "imageKey": "13bc9e78"
+        },
+        {
+          "id": "item-mvnm5zvx-2egc7m",
+          "name": "우영미 블랙 후드 티셔츠 (105)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "a02369f5"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261025-05-cap"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-72-flat-v1.webp"
+    },
+    {
+      "id": "edit-73",
+      "title": "검정 후드에 베이지 바지",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "바지 하나 밝게 바꿨을 뿐인데 달라요.",
+      "reason": "검정 코트와 검정 후드는 한 덩어리로 보이고 베이지 바지가 시선을 아래로 내려줘요. 크림색 신발이 바지와 이어져요.",
+      "tip": "밝은 바지와 신발은 눈 녹은 길에서 쉽게 더러워져요. 길이 마른 날에 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-18-stucoat",
+          "name": "STU 핸드 스티치 더블 코트 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "9ea06587"
+        },
+        {
+          "id": "item-mvnm5zvx-2egc7m",
+          "name": "우영미 블랙 후드 티셔츠 (105)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "a02369f5"
+        },
+        {
+          "id": "item-20261029-15-beigepants",
+          "name": "우영미 23SS 베이지 셋업 팬츠",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "beige",
+          "imageKey": "850341ad"
+        },
+        {
+          "id": "item-20261025-08-jumpman",
+          "name": "조던 x 트래비스 스캇 점프맨 잭 TR 브라이트 캑터스",
+          "brand": "JORDAN x TRAVIS SCOTT",
+          "cat": "shoes",
+          "color": "cream",
+          "imageKey": "c0b586ab"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-73-flat-v1.webp"
+    },
+    {
+      "id": "edit-74",
+      "title": "코트, 후드, 갈색 데님",
+      "group": "street",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "검정 두 겹에 갈색 하나.",
+      "reason": "검정 코트와 후드 아래에 갈색 데님을 두면 올블랙보다 부드러워요. 넓은 바지통이 긴 코트와 균형을 맞춰요.",
+      "tip": "바지가 길어서 밑단이 바닥에 닿지 않게 한 번 접어 입어도 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261029-17-beltedcoat",
+          "name": "우영미 벨티드 울 코트 블랙",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "6174e449"
+        },
+        {
+          "id": "item-mvnm5zvx-2egc7m",
+          "name": "우영미 블랙 후드 티셔츠 (105)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "a02369f5"
+        },
+        {
+          "id": "item-20261102-hecommends",
+          "name": "헤코멘즈 롱 와이드 브라운 데님 팬츠",
+          "brand": "HECOMMENDS",
+          "cat": "bottom",
+          "color": "brown",
+          "imageKey": "087091db"
+        },
+        {
+          "id": "item-20261025-08-jumpman",
+          "name": "조던 x 트래비스 스캇 점프맨 잭 TR 브라이트 캑터스",
+          "brand": "JORDAN x TRAVIS SCOTT",
+          "cat": "shoes",
+          "color": "cream",
+          "imageKey": "c0b586ab"
+        }
+      ],
+      "addons": [
+        "item-20261103-cap",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-74-flat-v1.webp"
+    },
+    {
+      "id": "edit-75",
+      "title": "니트 밖으로 나온 체크",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "체크는 깃만 보여도 충분해요.",
+      "reason": "체크 셔츠를 니트 안에 넣으면 무늬가 깃에서만 보여 어렵지 않아요. 나머지는 회색과 검정으로 눌렀어요.",
+      "tip": "셔츠 밑단이 니트 아래로 조금 보여도 괜찮아요. 소매는 니트 밖으로 1cm만 꺼내세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-18-stucoat",
+          "name": "STU 핸드 스티치 더블 코트 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "9ea06587"
+        },
+        {
+          "id": "item-20261103-check-shirt",
+          "name": "블랙 화이트 체크 셔츠",
+          "brand": "브랜드 미상",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "edf24afe"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-75-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 캐주얼 정장 겨울 룩",
+        "url": "https://www.gqkorea.co.kr/?p=356945"
+      }
+    },
+    {
+      "id": "edit-76",
+      "title": "카키, 베이지, 갈색에 체크 한 줄",
+      "group": "date",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "겨울 산책에 어울리는 색이에요.",
+      "reason": "카키와 베이지, 갈색은 서로 가까운 색이라 겹쳐도 편안해요. 흑백 체크 깃이 흐려질 수 있는 얼굴 쪽을 또렷하게 해줘요.",
+      "tip": "데님이 거친 편이라 로퍼로 눌러 주세요. 바람이 찬 날에는 코트 깃을 세우면 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261029-11-balmacaan",
+          "name": "언더마이카 리전 02 발마칸 오버사이즈 울 코트 카키",
+          "brand": "UNDERMYCAR",
+          "cat": "outer",
+          "color": "green",
+          "imageKey": "13bc9e78"
+        },
+        {
+          "id": "item-20261103-check-shirt",
+          "name": "블랙 화이트 체크 셔츠",
+          "brand": "브랜드 미상",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "edf24afe"
+        },
+        {
+          "id": "item-20261103-margiela",
+          "name": "메종 마르지엘라 베이지 울 알파카 크루넥 니트",
+          "brand": "Maison Margiela",
+          "cat": "top",
+          "color": "beige",
+          "imageKey": "b89fc5e5"
+        },
+        {
+          "id": "item-20261102-yournus-balloon",
+          "name": "어쿠 블렌디드 빈티지 데미지 워싱 와이드 데님 팬츠 브라운",
+          "brand": "어쿠 / ACOU",
+          "cat": "bottom",
+          "color": "brown",
+          "imageKey": "f8f2636f"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261103-givenchy"
+      ],
+      "fragrance": "item-20261103-tamdao",
+      "image": "./assets/curated-look-76-flat-v1.webp"
+    },
+    {
+      "id": "edit-77",
+      "title": "베이지 니트 속 브라운 셔츠",
+      "group": "date",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "비슷한 색 세 개를 겹쳤어요.",
+      "reason": "브라운 셔츠, 베이지 니트, 갈색 데님은 색은 비슷하고 질감이 달라 심심하지 않아요. 검정 코트가 바깥을 정리해요.",
+      "tip": "셔츠 깃 끝이 뾰족하니 니트 밖으로 꺼내 모양을 살리세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-17-beltedcoat",
+          "name": "우영미 벨티드 울 코트 블랙",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "6174e449"
+        },
+        {
+          "id": "item-20261103-michiko",
+          "name": "미치코 런던 포켓 셔츠 라이트 브라운",
+          "brand": "MICHIKO LONDON",
+          "cat": "top",
+          "color": "brown",
+          "imageKey": "9156b42f"
+        },
+        {
+          "id": "item-20261103-margiela",
+          "name": "메종 마르지엘라 베이지 울 알파카 크루넥 니트",
+          "brand": "Maison Margiela",
+          "cat": "top",
+          "color": "beige",
+          "imageKey": "b89fc5e5"
+        },
+        {
+          "id": "item-20261102-hecommends",
+          "name": "헤코멘즈 롱 와이드 브라운 데님 팬츠",
+          "brand": "HECOMMENDS",
+          "cat": "bottom",
+          "color": "brown",
+          "imageKey": "087091db"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-tamdao",
+      "image": "./assets/curated-look-77-flat-v1.webp"
+    },
+    {
+      "id": "edit-78",
+      "title": "코트 안의 보라 베스트",
+      "group": "date",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "코트를 벗는 자리에서 입으세요.",
+      "reason": "보라 무늬 베스트가 주인공이라 셔츠는 흰색, 바지는 회색으로 비워 뒀어요. 코트를 벗는 저녁 자리에 잘 맞아요.",
+      "tip": "베스트는 소매가 없어 보온이 약해요. 이동이 짧은 날에 입고 코트는 여며 주세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-18-stucoat",
+          "name": "STU 핸드 스티치 더블 코트 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "9ea06587"
+        },
+        {
+          "id": "item-20261103-ceindre-shirt",
+          "name": "세인드 소프트 히든 포켓 루즈핏 셔츠 화이트 Free",
+          "brand": "CEINDRE",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "f59ce85e"
+        },
+        {
+          "id": "item-20261103-vest",
+          "name": "스탠다드 저널 퍼플 패턴 니트 베스트",
+          "brand": "STANDARD JOURNAL",
+          "cat": "top",
+          "color": "purple",
+          "imageKey": "95bfb997"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261103-givenchy"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-78-flat-v1.webp"
+    },
+    {
+      "id": "edit-79",
+      "title": "무늬 베스트에 흑청",
+      "group": "date",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "무늬는 하나, 나머지는 민무늬로.",
+      "reason": "베스트의 짙은 회색이 흑청과 이어져서 보라색이 튀지 않아요. 갈색 로퍼로 아래쪽에 따뜻함을 더했어요.",
+      "tip": "셔츠 소매를 접지 않고 길게 두면 베스트와 균형이 맞아요. 추운 날은 실내 위주로 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-17-beltedcoat",
+          "name": "우영미 벨티드 울 코트 블랙",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "6174e449"
+        },
+        {
+          "id": "item-20261102-white-shirt",
+          "name": "화이트 포켓 셔츠 (브랜드 미상)",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "5ded0982"
+        },
+        {
+          "id": "item-20261103-vest",
+          "name": "스탠다드 저널 퍼플 패턴 니트 베스트",
+          "brand": "STANDARD JOURNAL",
+          "cat": "top",
+          "color": "purple",
+          "imageKey": "95bfb997"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-bibiang",
+      "image": "./assets/curated-look-79-flat-v1.webp"
+    },
+    {
+      "id": "edit-80",
+      "title": "흰 티에 검정 가디건",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "가디건 윗단추 두 개만 풀어 보세요.",
+      "reason": "흰 티가 가디건 사이로 조금 보여 셔츠보다 편한 느낌이에요. 카키 코트와 웜그레이 바지는 채도가 낮아 잘 섞여요.",
+      "tip": "티셔츠 목선이 가디건 밖으로 살짝만 보이게 하세요. 한파에는 얇은 내의를 더하는 게 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261029-11-balmacaan",
+          "name": "언더마이카 리전 02 발마칸 오버사이즈 울 코트 카키",
+          "brand": "UNDERMYCAR",
+          "cat": "outer",
+          "color": "green",
+          "imageKey": "13bc9e78"
+        },
+        {
+          "id": "item-20261114-basic-tee-white",
+          "name": "기본핏 무지 반팔 티셔츠 화이트",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "b549b94c"
+        },
+        {
+          "id": "item-20261114-polo-cable-cardigan",
+          "name": "폴로 랄프 로렌 케이블 니트 가디건 블랙 (여성 XL)",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "29338206"
+        },
+        {
+          "id": "item-20261103-ceindre-pants",
+          "name": "세인드 사이드 턱 와이드 커브 슬랙스 웜그레이 L",
+          "brand": "CEINDRE",
+          "cat": "bottom",
+          "color": "gray",
+          "imageKey": "2d1b37f8"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-chrome-ring"
+      ],
+      "fragrance": "item-20261103-bibiang",
+      "image": "./assets/curated-look-80-flat-v1.webp",
+      "idea": {
+        "name": "Ape to Gentleman · 2026 겨울 가이드",
+        "url": "https://www.apetogentleman.com/mens-winter-fashion/"
+      }
+    },
+    {
+      "id": "edit-81",
+      "title": "쿼터집 안에 셔츠",
+      "group": "office",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "지퍼를 조금 내려 깃을 꺼내세요.",
+      "reason": "쿼터집 니트에 셔츠 깃이 더해지면 회의에 들어가도 괜찮은 차림이 돼요. 베이지 바지가 전체를 가볍게 해요.",
+      "tip": "지퍼는 가슴 위까지만 내리고 셔츠 깃은 니트 안쪽에 세워 두세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-18-stucoat",
+          "name": "STU 핸드 스티치 더블 코트 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "9ea06587"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261103-polo",
+          "name": "폴로 랄프로렌 쿼터집 니트 라이트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "b03f8b0d"
+        },
+        {
+          "id": "item-20261029-15-beigepants",
+          "name": "우영미 23SS 베이지 셋업 팬츠",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "beige",
+          "imageKey": "850341ad"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-le-labo",
+      "image": "./assets/curated-look-81-flat-v1.webp"
+    },
+    {
+      "id": "edit-82",
+      "title": "회색 니트와 웜그레이 바지",
+      "group": "office",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "차가운 회색과 따뜻한 회색을 겹쳤어요.",
+      "reason": "같은 회색이어도 니트는 차갑고 바지는 따뜻해서 층이 나뉘어 보여요. 흰 셔츠 깃이 경계를 깨끗하게 해줘요.",
+      "tip": "바지통이 넓으니 니트 앞쪽 밑단만 살짝 넣어 허리 위치를 보여주세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-17-beltedcoat",
+          "name": "우영미 벨티드 울 코트 블랙",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "6174e449"
+        },
+        {
+          "id": "item-20261102-white-shirt",
+          "name": "화이트 포켓 셔츠 (브랜드 미상)",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "5ded0982"
+        },
+        {
+          "id": "item-20261103-polo",
+          "name": "폴로 랄프로렌 쿼터집 니트 라이트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "b03f8b0d"
+        },
+        {
+          "id": "item-20261103-ceindre-pants",
+          "name": "세인드 사이드 턱 와이드 커브 슬랙스 웜그레이 L",
+          "brand": "CEINDRE",
+          "cat": "bottom",
+          "color": "gray",
+          "imageKey": "2d1b37f8"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-le-labo",
+      "image": "./assets/curated-look-82-flat-v1.webp"
+    },
+    {
+      "id": "edit-83",
+      "title": "카키 코트와 검정 카고",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "많이 걷는 겨울날에.",
+      "reason": "주머니가 많은 카고와 운동화로 움직이기 편하게 하고, 위는 셔츠와 쿼터집으로 단정하게 뒀어요.",
+      "tip": "짐은 백팩에 넣고 카고 주머니는 비워 두면 바지 모양이 망가지지 않아요.",
+      "pieces": [
+        {
+          "id": "item-20261029-11-balmacaan",
+          "name": "언더마이카 리전 02 발마칸 오버사이즈 울 코트 카키",
+          "brand": "UNDERMYCAR",
+          "cat": "outer",
+          "color": "green",
+          "imageKey": "13bc9e78"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261103-polo",
+          "name": "폴로 랄프로렌 쿼터집 니트 라이트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "b03f8b0d"
+        },
+        {
+          "id": "item-20261114-woo-cargo",
+          "name": "우영미 22SS 블랙 벨트 디테일 카고 팬츠 (50)",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "black",
+          "imageKey": "1185a925"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-83-flat-v1.webp"
+    },
+    {
+      "id": "edit-84",
+      "title": "스웨이드에 쿼터집",
+      "group": "daily",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "코트가 지겨운 날엔 짧은 재킷.",
+      "reason": "짧은 스웨이드 재킷은 다리가 길어 보이고 흑청과 질감이 잘 맞아요. 회색 니트가 어두운 옷 사이를 밝혀줘요.",
+      "tip": "재킷이 짧아 한파에는 추워요. 기온이 영상인 날에 입고 비 오는 날은 피하세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-16-stusuede",
+          "name": "STU 22FW 고트 스웨이드 자켓 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "d58a3e62"
+        },
+        {
+          "id": "item-20261103-polo",
+          "name": "폴로 랄프로렌 쿼터집 니트 라이트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "b03f8b0d"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-84-flat-v1.webp"
+    },
+    {
+      "id": "edit-85",
+      "title": "스웨이드와 베이지 바지",
+      "group": "date",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "재킷과 로퍼, 스웨이드끼리 맞췄어요.",
+      "reason": "재킷과 신발의 질감이 같아 색이 달라도 한 세트처럼 보여요. 베이지 바지가 저녁 자리에 부드럽게 어울려요.",
+      "tip": "스웨이드는 물에 약하니 마른 날에 입으세요. 한파에는 코트로 바꾸는 게 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261029-16-stusuede",
+          "name": "STU 22FW 고트 스웨이드 자켓 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "d58a3e62"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261029-15-beigepants",
+          "name": "우영미 23SS 베이지 셋업 팬츠",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "beige",
+          "imageKey": "850341ad"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261103-givenchy"
+      ],
+      "fragrance": "item-20261103-tamdao",
+      "image": "./assets/curated-look-85-flat-v1.webp"
+    },
+    {
+      "id": "edit-86",
+      "title": "봄버를 단정하게",
+      "group": "date",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "셔츠 깃 하나로 봄버가 얌전해져요.",
+      "reason": "부피 있는 MA-1 안에 셔츠와 니트를 넣으면 캐주얼한 재킷도 약속 자리에 맞아요. 넓은 바지가 부피를 받쳐줘요.",
+      "tip": "재킷 지퍼는 열고 셔츠 밑단은 바지 안에 넣어 허리선을 정리하세요.",
+      "pieces": [
+        {
+          "id": "item-20261025-06-ma1",
+          "name": "우영미 백로고 MA-1 블랙",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "1e949c8c"
+        },
+        {
+          "id": "item-20261102-white-shirt",
+          "name": "화이트 포켓 셔츠 (브랜드 미상)",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "5ded0982"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261103-ceindre-pants",
+          "name": "세인드 사이드 턱 와이드 커브 슬랙스 웜그레이 L",
+          "brand": "CEINDRE",
+          "cat": "bottom",
+          "color": "gray",
+          "imageKey": "2d1b37f8"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-86-flat-v1.webp"
+    },
+    {
+      "id": "edit-87",
+      "title": "항공 점퍼, 회색 니트, 흑청",
+      "group": "street",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "올겨울 자주 보이는 항공 점퍼 조합이에요.",
+      "reason": "항공 점퍼에 회색 상의와 여유 있는 청바지를 맞춘 최근 겨울 코디를 옷장 옷으로 옮겼어요. 신발은 검정 구두로 눌렀어요.",
+      "tip": "데님 밑단은 접지 말고 구두 위로 떨어뜨리세요. 목이 허전하면 짧은 머플러를 더해도 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261025-06-ma1",
+          "name": "우영미 백로고 MA-1 블랙",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "1e949c8c"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-cap",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-87-flat-v1.webp",
+      "idea": {
+        "name": "에스콰이어 · 겨울 아우터 코디법",
+        "url": "https://www.esquirekorea.co.kr/article/1913302"
+      }
+    },
+    {
+      "id": "edit-88",
+      "title": "눈 오는 출근길",
+      "group": "office",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "바람막이에 슬랙스, 요즘은 섞어 입어요.",
+      "reason": "기능성 재킷과 슬랙스를 섞는 방식이에요. 안에 쿼터집을 입어 사무실에서 재킷만 벗으면 단정해져요.",
+      "tip": "재킷 자체는 두껍지 않아요. 많이 추우면 안에 얇은 옷을 한 겹 더 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-12-supreme",
+          "name": "슈프림 x 노스페이스 서밋 아우터 테이프 심 자켓 블랙",
+          "brand": "Supreme x The North Face",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "edae4d4d"
+        },
+        {
+          "id": "item-20261103-polo",
+          "name": "폴로 랄프로렌 쿼터집 니트 라이트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "b03f8b0d"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-88-flat-v1.webp",
+      "idea": {
+        "name": "Ape to Gentleman · 2027 봄여름 트렌드",
+        "url": "https://www.apetogentleman.com/mens-ss27-fashion-trends/"
+      }
+    },
+    {
+      "id": "edit-89",
+      "title": "기능성 재킷 안의 베이지 니트",
+      "group": "street",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "안쪽만 부드럽게 바꿨어요.",
+      "reason": "재킷, 카고, 운동화가 모두 검정이라 베이지 니트 하나가 또렷하게 보여요. 거친 옷과 부드러운 니트의 차이도 좋아요.",
+      "tip": "지퍼를 반쯤 열어 니트를 보이게 하세요. 니트가 재킷 안에서 뭉치지 않게 소매를 펴 주세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-12-supreme",
+          "name": "슈프림 x 노스페이스 서밋 아우터 테이프 심 자켓 블랙",
+          "brand": "Supreme x The North Face",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "edae4d4d"
+        },
+        {
+          "id": "item-20261103-margiela",
+          "name": "메종 마르지엘라 베이지 울 알파카 크루넥 니트",
+          "brand": "Maison Margiela",
+          "cat": "top",
+          "color": "beige",
+          "imageKey": "b89fc5e5"
+        },
+        {
+          "id": "item-20261114-woo-cargo",
+          "name": "우영미 22SS 블랙 벨트 디테일 카고 팬츠 (50)",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "black",
+          "imageKey": "1185a925"
+        },
+        {
+          "id": "item-20261025-02-track",
+          "name": "발렌시아가 트랙 스니커즈 블랙 (43)",
+          "brand": "BALENCIAGA / 발렌시아가",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "5d391492"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-89-flat-v1.webp"
+    },
+    {
+      "id": "edit-90",
+      "title": "네이비 가죽과 회색",
+      "group": "date",
+      "seasonKey": "winter",
+      "season": "겨울",
+      "line": "파란 가죽 말고는 전부 회색이에요.",
+      "reason": "네이비 가죽이 눈에 띄는 옷이라 니트와 바지는 회색으로 조용하게 맞췄어요. 구두로 끝을 단정하게 잡아요.",
+      "tip": "가죽은 바람은 막지만 보온은 약해요. 영상 기온의 저녁 약속에 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261025-01-leather",
+          "name": "우영미 21FW 사슴가죽 자켓 네이비 (48)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "navy",
+          "imageKey": "4ea007cb"
+        },
+        {
+          "id": "item-20261114-basic-gray-knit",
+          "name": "기본 멜란지 그레이 크루넥 니트",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "0877a121"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-chrome-ring"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-90-flat-v1.webp"
+    },
+    {
+      "id": "edit-91",
+      "title": "트렌치 안에 브라운 셔츠",
+      "group": "date",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "베이지에서 갈색까지 천천히 진해져요.",
+      "reason": "트렌치, 브라운 셔츠, 갈색 로퍼가 밝은 색부터 진한 색으로 이어져요. 웜그레이 바지가 중간을 맡아요.",
+      "tip": "셔츠 단추를 하나 풀고 트렌치는 열어 입으세요. 소매를 한 번 접으면 더 가벼워 보여요.",
+      "pieces": [
+        {
+          "id": "item-20261025-04-trench",
+          "name": "우영미 턴업 트렌치코트 베이지 (46)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "beige",
+          "imageKey": "cd321020"
+        },
+        {
+          "id": "item-20261103-michiko",
+          "name": "미치코 런던 포켓 셔츠 라이트 브라운",
+          "brand": "MICHIKO LONDON",
+          "cat": "top",
+          "color": "brown",
+          "imageKey": "9156b42f"
+        },
+        {
+          "id": "item-20261103-ceindre-pants",
+          "name": "세인드 사이드 턱 와이드 커브 슬랙스 웜그레이 L",
+          "brand": "CEINDRE",
+          "cat": "bottom",
+          "color": "gray",
+          "imageKey": "2d1b37f8"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261103-givenchy"
+      ],
+      "fragrance": "item-20261103-tamdao",
+      "image": "./assets/curated-look-91-flat-v1.webp"
+    },
+    {
+      "id": "edit-92",
+      "title": "트렌치에 회색 타이",
+      "group": "office",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "봄비 오는 출근길에 좋아요.",
+      "reason": "셔츠, 타이, 바지를 회색 계열로 맞춰 트렌치의 베이지가 깨끗하게 보여요. 검정 구두가 아래를 잡아줘요.",
+      "tip": "타이 끝이 벨트 버클에 닿는 길이로 매고 셔츠는 바지 안에 넣으세요.",
+      "pieces": [
+        {
+          "id": "item-20261025-04-trench",
+          "name": "우영미 턴업 트렌치코트 베이지 (46)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "beige",
+          "imageKey": "cd321020"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        },
+        {
+          "id": "item-20261103-ceindre-tie",
+          "name": "세인드 Ne 비비안 솔리드 타이 그레이 Free",
+          "brand": "CEINDRE",
+          "cat": "accessory",
+          "color": "gray",
+          "imageKey": "637bdb18"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-le-labo",
+      "image": "./assets/curated-look-92-flat-v1.webp"
+    },
+    {
+      "id": "edit-93",
+      "title": "트렌치에 흰 티",
+      "group": "daily",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "흰 티 한 장이면 트렌치도 편해져요.",
+      "reason": "격식 있는 트렌치에 흰 티와 흑청을 받치면 동네에서도 부담이 없어요. 운동화라 오래 걸어도 괜찮아요.",
+      "tip": "티셔츠는 앞쪽만 살짝 넣고 트렌치는 단추를 열어 가볍게 걸치세요.",
+      "pieces": [
+        {
+          "id": "item-20261025-04-trench",
+          "name": "우영미 턴업 트렌치코트 베이지 (46)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "beige",
+          "imageKey": "cd321020"
+        },
+        {
+          "id": "item-20261114-basic-tee-white",
+          "name": "기본핏 무지 반팔 티셔츠 화이트",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "b549b94c"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-93-flat-v1.webp"
+    },
+    {
+      "id": "edit-94",
+      "title": "밝은 트렌치에 검정 후드",
+      "group": "street",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "밝은 코트에는 검정 후드가 잘 맞아요.",
+      "reason": "베이지 트렌치와 검정 후드는 대비가 뚜렷해 후드 모양이 잘 살아요. 검정 카고로 위아래를 이어 정돈했어요.",
+      "tip": "후드 모자를 트렌치 깃 밖으로 꺼내세요. 낮에 더우면 후드만 입어도 되는 조합이에요.",
+      "pieces": [
+        {
+          "id": "item-20261025-04-trench",
+          "name": "우영미 턴업 트렌치코트 베이지 (46)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "beige",
+          "imageKey": "cd321020"
+        },
+        {
+          "id": "item-mvnm5zvx-2egc7m",
+          "name": "우영미 블랙 후드 티셔츠 (105)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "a02369f5"
+        },
+        {
+          "id": "item-20261114-woo-cargo",
+          "name": "우영미 22SS 블랙 벨트 디테일 카고 팬츠 (50)",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "black",
+          "imageKey": "1185a925"
+        },
+        {
+          "id": "item-20261025-08-jumpman",
+          "name": "조던 x 트래비스 스캇 점프맨 잭 TR 브라이트 캑터스",
+          "brand": "JORDAN x TRAVIS SCOTT",
+          "cat": "shoes",
+          "color": "cream",
+          "imageKey": "c0b586ab"
+        }
+      ],
+      "addons": [
+        "item-20261103-cap",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-94-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 롱코트 공식 5",
+        "url": "https://www.gqkorea.co.kr/?p=345194"
+      }
+    },
+    {
+      "id": "edit-95",
+      "title": "트렌치 사이의 보라 무늬",
+      "group": "date",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "트렌치를 열 때만 무늬가 보여요.",
+      "reason": "차분한 트렌치 안에 무늬 베스트를 숨겨 두는 재미가 있어요. 갈색 데님과 로퍼는 봄에도 부드러운 색이에요.",
+      "tip": "셔츠 깃은 베스트 밖으로 꺼내고 소매는 두 번 접어 가볍게 하세요.",
+      "pieces": [
+        {
+          "id": "item-20261025-04-trench",
+          "name": "우영미 턴업 트렌치코트 베이지 (46)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "beige",
+          "imageKey": "cd321020"
+        },
+        {
+          "id": "item-20261103-ceindre-shirt",
+          "name": "세인드 소프트 히든 포켓 루즈핏 셔츠 화이트 Free",
+          "brand": "CEINDRE",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "f59ce85e"
+        },
+        {
+          "id": "item-20261103-vest",
+          "name": "스탠다드 저널 퍼플 패턴 니트 베스트",
+          "brand": "STANDARD JOURNAL",
+          "cat": "top",
+          "color": "purple",
+          "imageKey": "95bfb997"
+        },
+        {
+          "id": "item-20261102-hecommends",
+          "name": "헤코멘즈 롱 와이드 브라운 데님 팬츠",
+          "brand": "HECOMMENDS",
+          "cat": "bottom",
+          "color": "brown",
+          "imageKey": "087091db"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-bibiang",
+      "image": "./assets/curated-look-95-flat-v1.webp"
+    },
+    {
+      "id": "edit-96",
+      "title": "갈색 블레이저에 청바지",
+      "group": "date",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "좋은 재킷에 청바지, 봄에는 이거면 돼요.",
+      "reason": "블레이저를 무심하게 걸치고 청바지를 맞추는 조합이에요. 흰 티가 목 주변을 가볍게 비워 줘요.",
+      "tip": "재킷 단추는 잠그지 말고 티셔츠는 바지 안에 넣어 허리선을 보여주세요.",
+      "pieces": [
+        {
+          "id": "item-20261025-03-blazer",
+          "name": "COS 릴렉스드 히든 투 버튼 블레이저 다크브라운 (48)",
+          "brand": "COS / 코스",
+          "cat": "outer",
+          "color": "brown",
+          "imageKey": "ce1a7589"
+        },
+        {
+          "id": "item-20261114-basic-tee-white",
+          "name": "기본핏 무지 반팔 티셔츠 화이트",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "b549b94c"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-96-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 봄 재킷 추천",
+        "url": "https://www.gqkorea.co.kr/?p=364975"
+      }
+    },
+    {
+      "id": "edit-97",
+      "title": "느슨한 타이에 데님",
+      "group": "office",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "슬랙스 대신 흑청, 타이는 느슨하게.",
+      "reason": "셔츠에 타이를 매고 슬랙스 대신 데님을 입는 지난봄부터 이어진 방식이에요. 갈색 재킷과 회색 셔츠가 차분하게 받쳐줘요.",
+      "tip": "타이 매듭을 조금 내리고 셔츠 첫 단추는 풀어 두세요. 데님은 구겨지지 않은 것으로 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261025-03-blazer",
+          "name": "COS 릴렉스드 히든 투 버튼 블레이저 다크브라운 (48)",
+          "brand": "COS / 코스",
+          "cat": "outer",
+          "color": "brown",
+          "imageKey": "ce1a7589"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        },
+        {
+          "id": "item-20261103-black-tie",
+          "name": "블랙 솔리드 슬림 넥타이",
+          "brand": "브랜드 미상",
+          "cat": "accessory",
+          "color": "black",
+          "imageKey": "bae77f1d"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-le-labo",
+      "image": "./assets/curated-look-97-flat-v1.webp",
+      "idea": {
+        "name": "에스콰이어 · 2026 봄여름 남성 트렌드",
+        "url": "https://www.esquirekorea.co.kr/article/1899345"
+      }
+    },
+    {
+      "id": "edit-98",
+      "title": "갈색 위에 갈색",
+      "group": "daily",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "티셔츠까지 갈색, 바지만 밝게.",
+      "reason": "재킷과 티셔츠, 로퍼를 갈색으로 묶고 바지만 베이지로 밝혔어요. 색이 적어서 티셔츠여도 갖춰 보여요.",
+      "tip": "티셔츠를 바지 안에 넣어 재킷 안쪽을 깔끔하게 하세요. 벨트를 한다면 갈색으로 맞추세요.",
+      "pieces": [
+        {
+          "id": "item-20261025-03-blazer",
+          "name": "COS 릴렉스드 히든 투 버튼 블레이저 다크브라운 (48)",
+          "brand": "COS / 코스",
+          "cat": "outer",
+          "color": "brown",
+          "imageKey": "ce1a7589"
+        },
+        {
+          "id": "item-20261114-basic-tee-brown",
+          "name": "기본핏 무지 반팔 티셔츠 브라운",
+          "brand": "",
+          "cat": "top",
+          "color": "brown",
+          "imageKey": "20bd8847"
+        },
+        {
+          "id": "item-20261029-15-beigepants",
+          "name": "우영미 23SS 베이지 셋업 팬츠",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "beige",
+          "imageKey": "850341ad"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-tamdao",
+      "image": "./assets/curated-look-98-flat-v1.webp"
+    },
+    {
+      "id": "edit-99",
+      "title": "갈색 재킷에 파란 가디건",
+      "group": "date",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "안 어울릴 것 같은 두 색이 다가올 봄 포인트예요.",
+      "reason": "갈색에 선명한 파랑을 붙이는 조합은 2027 봄여름에 주목받는 색 맞춤이에요. 바지는 웜그레이로 조용하게 뒀어요.",
+      "tip": "가디건은 비침이 있어요. 안에 얇은 흰 나시나 티셔츠를 입고 단추는 끝까지 잠그세요.",
+      "pieces": [
+        {
+          "id": "item-20261025-03-blazer",
+          "name": "COS 릴렉스드 히든 투 버튼 블레이저 다크브라운 (48)",
+          "brand": "COS / 코스",
+          "cat": "outer",
+          "color": "brown",
+          "imageKey": "ce1a7589"
+        },
+        {
+          "id": "item-20261103-noco-cardigan",
+          "name": "애즈클로 스카시 카라 가디건 블루",
+          "brand": "ASCLO",
+          "cat": "top",
+          "color": "blue",
+          "imageKey": "e9e9a298"
+        },
+        {
+          "id": "item-20261103-ceindre-pants",
+          "name": "세인드 사이드 턱 와이드 커브 슬랙스 웜그레이 L",
+          "brand": "CEINDRE",
+          "cat": "bottom",
+          "color": "gray",
+          "imageKey": "2d1b37f8"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261103-givenchy"
+      ],
+      "fragrance": "item-20261103-bibiang",
+      "image": "./assets/curated-look-99-flat-v1.webp",
+      "idea": {
+        "name": "Ape to Gentleman · 2027 봄여름 트렌드",
+        "url": "https://www.apetogentleman.com/mens-ss27-fashion-trends/"
+      }
+    },
+    {
+      "id": "edit-100",
+      "title": "더블 재킷에 검정 티",
+      "group": "date",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "셔츠를 빼면 더블 재킷도 쉬워요.",
+      "reason": "베이지 더블 재킷 안에 검정 티를 넣으면 격식이 내려가고 색 대비는 또렷해져요. 카고 바지로 한 번 더 풀었어요.",
+      "tip": "재킷은 잠가도 열어도 좋아요. 티셔츠는 목이 늘어나지 않은 것으로 고르세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-14-beigejacket",
+          "name": "우영미 23SS 베이지 더블 재킷",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "beige",
+          "imageKey": "a7e3f41b"
+        },
+        {
+          "id": "item-20261114-basic-tee-black",
+          "name": "기본핏 무지 반팔 티셔츠 블랙",
+          "brand": "",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "c72e89c6"
+        },
+        {
+          "id": "item-20261114-woo-cargo",
+          "name": "우영미 22SS 블랙 벨트 디테일 카고 팬츠 (50)",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "black",
+          "imageKey": "1185a925"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-chrome-ring"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-100-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 가벼운 재킷 코디 모음",
+        "url": "https://www.gqkorea.co.kr/?p=372251"
+      }
+    },
+    {
+      "id": "edit-101",
+      "title": "베이지 재킷과 회색 셔츠",
+      "group": "office",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "금요일 출근은 이 정도로.",
+      "reason": "회색 셔츠와 베이지 재킷은 대비가 약해 편안하고, 흑청이 아래에서 중심을 잡아줘요.",
+      "tip": "셔츠 단추는 하나만 풀고 재킷 소매 밖으로 셔츠가 조금 보이게 하세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-14-beigejacket",
+          "name": "우영미 23SS 베이지 더블 재킷",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "beige",
+          "imageKey": "a7e3f41b"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-le-labo",
+      "image": "./assets/curated-look-101-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 봄 재킷 추천",
+        "url": "https://www.gqkorea.co.kr/?p=364975"
+      }
+    },
+    {
+      "id": "edit-102",
+      "title": "재킷 안에 축구 저지",
+      "group": "street",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "저지 깃을 셔츠 깃처럼 쓰세요.",
+      "reason": "크림색 저지는 깃이 있어 재킷 안에서 셔츠처럼 보여요. 베이지 재킷과 색이 가까워 튀지 않아요.",
+      "tip": "저지 단추를 풀고 깃만 정리하세요. 저지가 길면 앞쪽을 바지에 살짝 넣어 주세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-14-beigejacket",
+          "name": "우영미 23SS 베이지 더블 재킷",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "beige",
+          "imageKey": "a7e3f41b"
+        },
+        {
+          "id": "item-20261103-liverpool",
+          "name": "나이키 리버풀 2021/22 어웨이 저지",
+          "brand": "NIKE x Liverpool FC",
+          "cat": "top",
+          "color": "cream",
+          "imageKey": "8d03cdd7"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261103-cap",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-102-flat-v1.webp"
+    },
+    {
+      "id": "edit-103",
+      "title": "검정 재킷, 흰 티, 흑청",
+      "group": "daily",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "고민하기 싫은 날의 정답.",
+      "reason": "검정과 흰색, 흑청만 써서 언제 입어도 무난해요. 구두를 신으면 저녁 약속까지 그대로 갈 수 있어요.",
+      "tip": "재킷 어깨가 넓으니 티셔츠는 몸에 적당히 맞는 것으로 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261102-woo-black-blazer",
+          "name": "우영미 블랙 투 버튼 울 트윌 블레이저",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "aed54376"
+        },
+        {
+          "id": "item-20261114-basic-tee-white",
+          "name": "기본핏 무지 반팔 티셔츠 화이트",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "b549b94c"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-103-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 봄 재킷 추천",
+        "url": "https://www.gqkorea.co.kr/?p=364975"
+      }
+    },
+    {
+      "id": "edit-104",
+      "title": "검정 재킷 속 분홍 저지",
+      "group": "street",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "분홍은 재킷 사이로만.",
+      "reason": "재킷이 분홍 저지를 대부분 가려서 부담 없이 색을 쓸 수 있어요. 은색 운동화가 저지의 운동복 느낌을 받아줘요.",
+      "tip": "재킷은 잠그고 분홍이 V자만큼만 보이게 하세요. 액세서리는 은색으로 맞추면 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261102-woo-black-blazer",
+          "name": "우영미 블랙 투 버튼 울 트윌 블레이저",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "aed54376"
+        },
+        {
+          "id": "item-20261103-supreme",
+          "name": "슈프림 크레스트 사커 저지 핑크 24FW",
+          "brand": "Supreme",
+          "cat": "top",
+          "color": "pink",
+          "imageKey": "b38ed01c"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261103-shox",
+          "name": "나이키 샥스 R4 블랙 메탈릭 실버",
+          "brand": "NIKE",
+          "cat": "shoes",
+          "color": "silver",
+          "imageKey": "cc82d905"
+        }
+      ],
+      "addons": [
+        "item-20261103-cap",
+        "item-20261102-chrome-ring"
+      ],
+      "fragrance": "item-20261103-bibiang",
+      "image": "./assets/curated-look-104-flat-v1.webp"
+    },
+    {
+      "id": "edit-105",
+      "title": "검정 재킷과 갈색 바지",
+      "group": "office",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "검정과 갈색, 같이 입어도 괜찮아요.",
+      "reason": "검정 재킷에 갈색 바지를 맞추고 타이를 맨 드라마 속 캐주얼 정장을 옷장 옷으로 옮겼어요. 회색 셔츠와 타이가 둘을 이어줘요.",
+      "tip": "바지가 데님이라 완전한 정장 자리에는 가벼워요. 자유로운 사무실이나 저녁 모임에 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261102-woo-black-blazer",
+          "name": "우영미 블랙 투 버튼 울 트윌 블레이저",
+          "brand": "WOOYOUNGMI",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "aed54376"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261102-hecommends",
+          "name": "헤코멘즈 롱 와이드 브라운 데님 팬츠",
+          "brand": "HECOMMENDS",
+          "cat": "bottom",
+          "color": "brown",
+          "imageKey": "087091db"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        },
+        {
+          "id": "item-20261103-ceindre-tie",
+          "name": "세인드 Ne 비비안 솔리드 타이 그레이 Free",
+          "brand": "CEINDRE",
+          "cat": "accessory",
+          "color": "gray",
+          "imageKey": "637bdb18"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-le-labo",
+      "image": "./assets/curated-look-105-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 캐주얼 정장 겨울 룩",
+        "url": "https://www.gqkorea.co.kr/?p=356945"
+      }
+    },
+    {
+      "id": "edit-106",
+      "title": "몰스킨 재킷에 회색 티",
+      "group": "daily",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "재킷인데 집업처럼 편하게.",
+      "reason": "몰스킨은 정장 재킷보다 편해 보여 티셔츠와 잘 맞아요. 짙은 회색에서 옅은 회색으로 이어져 차분해요.",
+      "tip": "재킷 단추는 열고 주머니에는 무거운 물건을 넣지 마세요.",
+      "pieces": [
+        {
+          "id": "item-20261102-henry-moleskin",
+          "name": "헨리코튼 몰스킨 블레이저 다크 그레이",
+          "brand": "HENRY COTTON'S",
+          "cat": "outer",
+          "color": "charcoal",
+          "imageKey": "152ebd15"
+        },
+        {
+          "id": "item-20261114-basic-tee-gray",
+          "name": "기본핏 무지 반팔 티셔츠 그레이",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "f1f06652"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-106-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 봄 재킷 추천",
+        "url": "https://www.gqkorea.co.kr/?p=364975"
+      }
+    },
+    {
+      "id": "edit-107",
+      "title": "짙은 재킷 아래 갈색 두 가지",
+      "group": "date",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "저녁에 쌀쌀해지면 재킷이 도와줘요.",
+      "reason": "브라운 셔츠와 갈색 데님을 짙은 회색 재킷이 눌러줘요. 거친 데님도 재킷과 로퍼 덕분에 단정해 보여요.",
+      "tip": "셔츠는 바지 안에 넣고 재킷을 열어 두세요. 데님의 해진 부분이 포인트가 돼요.",
+      "pieces": [
+        {
+          "id": "item-20261102-henry-moleskin",
+          "name": "헨리코튼 몰스킨 블레이저 다크 그레이",
+          "brand": "HENRY COTTON'S",
+          "cat": "outer",
+          "color": "charcoal",
+          "imageKey": "152ebd15"
+        },
+        {
+          "id": "item-20261103-michiko",
+          "name": "미치코 런던 포켓 셔츠 라이트 브라운",
+          "brand": "MICHIKO LONDON",
+          "cat": "top",
+          "color": "brown",
+          "imageKey": "9156b42f"
+        },
+        {
+          "id": "item-20261102-yournus-balloon",
+          "name": "어쿠 블렌디드 빈티지 데미지 워싱 와이드 데님 팬츠 브라운",
+          "brand": "어쿠 / ACOU",
+          "cat": "bottom",
+          "color": "brown",
+          "imageKey": "f8f2636f"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261103-givenchy"
+      ],
+      "fragrance": "item-20261103-tamdao",
+      "image": "./assets/curated-look-107-flat-v1.webp"
+    },
+    {
+      "id": "edit-108",
+      "title": "재킷, 후드, 볼캡",
+      "group": "street",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "재킷이 부담스러우면 후드를 넣으세요.",
+      "reason": "블레이저에 후드와 볼캡을 더해 편하게 입는 초봄 방식이에요. 베이지 바지가 어두운 상의를 봄답게 바꿔줘요.",
+      "tip": "후드 모자를 재킷 깃 밖으로 꺼내세요. 후드가 두꺼우면 재킷 단추는 열어 두는 게 편해요.",
+      "pieces": [
+        {
+          "id": "item-20261102-henry-moleskin",
+          "name": "헨리코튼 몰스킨 블레이저 다크 그레이",
+          "brand": "HENRY COTTON'S",
+          "cat": "outer",
+          "color": "charcoal",
+          "imageKey": "152ebd15"
+        },
+        {
+          "id": "item-mvnm5zvx-2egc7m",
+          "name": "우영미 블랙 후드 티셔츠 (105)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "a02369f5"
+        },
+        {
+          "id": "item-20261029-15-beigepants",
+          "name": "우영미 23SS 베이지 셋업 팬츠",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "beige",
+          "imageKey": "850341ad"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261025-05-cap",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-108-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 초봄까지 입는 아우터 5",
+        "url": "https://www.gqkorea.co.kr/?p=361642"
+      }
+    },
+    {
+      "id": "edit-109",
+      "title": "스웨이드 재킷과 갈색 데님",
+      "group": "daily",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "봄 햇살에는 스웨이드가 예뻐요.",
+      "reason": "검정 스웨이드와 갈색 데님은 둘 다 결이 보여서 색이 적어도 심심하지 않아요. 흰 티로 가운데를 비웠어요.",
+      "tip": "비 소식이 있으면 피하세요. 재킷은 열고 티셔츠는 앞쪽만 넣어 입으면 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261029-16-stusuede",
+          "name": "STU 22FW 고트 스웨이드 자켓 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "d58a3e62"
+        },
+        {
+          "id": "item-20261114-basic-tee-white",
+          "name": "기본핏 무지 반팔 티셔츠 화이트",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "b549b94c"
+        },
+        {
+          "id": "item-20261102-hecommends",
+          "name": "헤코멘즈 롱 와이드 브라운 데님 팬츠",
+          "brand": "HECOMMENDS",
+          "cat": "bottom",
+          "color": "brown",
+          "imageKey": "087091db"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-109-flat-v1.webp"
+    },
+    {
+      "id": "edit-110",
+      "title": "스웨이드에 검정 후드",
+      "group": "street",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "꾸민 듯 안 꾸민 듯.",
+      "reason": "스웨이드 봄버에 검정 후드를 넣은 지난봄 배우의 사복 조합을 옷장 옷으로 옮겼어요. 흑청과 구두로 전체를 어둡게 묶었어요.",
+      "tip": "재킷 지퍼를 열고 후드 끈은 길이를 맞춰 정리하세요. 비 오는 날은 피하세요.",
+      "pieces": [
+        {
+          "id": "item-20261029-16-stusuede",
+          "name": "STU 22FW 고트 스웨이드 자켓 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "d58a3e62"
+        },
+        {
+          "id": "item-mvnm5zvx-2egc7m",
+          "name": "우영미 블랙 후드 티셔츠 (105)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "a02369f5"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-cap",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-110-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 가벼운 재킷 코디 모음",
+        "url": "https://www.gqkorea.co.kr/?p=372251"
+      }
+    },
+    {
+      "id": "edit-111",
+      "title": "주황 티 하나",
+      "group": "street",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "검정 사이에 주황만 남겼어요.",
+      "reason": "검정 재킷과 카고 사이로 주황이 좁게 보여 튀지만 과하지 않아요. 색 하나를 일부러 더하는 봄 스타일이에요.",
+      "tip": "재킷을 반쯤 잠가 주황이 보이는 폭을 줄이면 처음 입어도 편해요.",
+      "pieces": [
+        {
+          "id": "item-20261029-16-stusuede",
+          "name": "STU 22FW 고트 스웨이드 자켓 블랙",
+          "brand": "STU",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "d58a3e62"
+        },
+        {
+          "id": "item-20261114-basic-tee-orange",
+          "name": "기본핏 무지 반팔 티셔츠 오렌지",
+          "brand": "",
+          "cat": "top",
+          "color": "orange",
+          "imageKey": "0a092629"
+        },
+        {
+          "id": "item-20261114-woo-cargo",
+          "name": "우영미 22SS 블랙 벨트 디테일 카고 팬츠 (50)",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "black",
+          "imageKey": "1185a925"
+        },
+        {
+          "id": "item-20261025-02-track",
+          "name": "발렌시아가 트랙 스니커즈 블랙 (43)",
+          "brand": "BALENCIAGA / 발렌시아가",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "5d391492"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-111-flat-v1.webp",
+      "idea": {
+        "name": "Ape to Gentleman · 2027 봄여름 트렌드",
+        "url": "https://www.apetogentleman.com/mens-ss27-fashion-trends/"
+      }
+    },
+    {
+      "id": "edit-112",
+      "title": "네이비 가죽과 흰 셔츠",
+      "group": "date",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "파랑, 흰색, 베이지. 봄 바다 색이에요.",
+      "reason": "네이비 가죽이 흰 셔츠와 베이지 바지를 만나면 무겁지 않아요. 짧은 재킷이라 다리도 길어 보여요.",
+      "tip": "셔츠는 꼭 바지 안에 넣으세요. 재킷이 짧아 밑단이 나오면 어수선해 보여요.",
+      "pieces": [
+        {
+          "id": "item-20261025-01-leather",
+          "name": "우영미 21FW 사슴가죽 자켓 네이비 (48)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "navy",
+          "imageKey": "4ea007cb"
+        },
+        {
+          "id": "item-20261103-ceindre-shirt",
+          "name": "세인드 소프트 히든 포켓 루즈핏 셔츠 화이트 Free",
+          "brand": "CEINDRE",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "f59ce85e"
+        },
+        {
+          "id": "item-20261029-15-beigepants",
+          "name": "우영미 23SS 베이지 셋업 팬츠",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "beige",
+          "imageKey": "850341ad"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-112-flat-v1.webp"
+    },
+    {
+      "id": "edit-113",
+      "title": "가죽 재킷에 가디건",
+      "group": "date",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "가죽 안은 부드러운 가디건으로.",
+      "reason": "짧은 가죽 재킷에 니트 가디건을 넣는 간절기 조합이에요. 회색 슬랙스가 가죽의 센 느낌을 줄여줘요.",
+      "tip": "가디건 윗단추를 풀어 흰 티를 보이게 하세요. 낮에 더우면 재킷은 어깨에 걸쳐도 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261025-01-leather",
+          "name": "우영미 21FW 사슴가죽 자켓 네이비 (48)",
+          "brand": "WOOYOUNGMI / 우영미",
+          "cat": "outer",
+          "color": "navy",
+          "imageKey": "4ea007cb"
+        },
+        {
+          "id": "item-20261114-basic-tee-white",
+          "name": "기본핏 무지 반팔 티셔츠 화이트",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "b549b94c"
+        },
+        {
+          "id": "item-20261114-polo-cable-cardigan",
+          "name": "폴로 랄프 로렌 케이블 니트 가디건 블랙 (여성 XL)",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "29338206"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-chrome-ring"
+      ],
+      "fragrance": "item-20261103-tamdao",
+      "image": "./assets/curated-look-113-flat-v1.webp",
+      "idea": {
+        "name": "에스콰이어 · 4월 간절기 아우터",
+        "url": "https://www.esquirekorea.co.kr/article/1900789"
+      }
+    },
+    {
+      "id": "edit-114",
+      "title": "크롭 재킷과 검정 바지",
+      "group": "date",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "위는 짧게, 아래는 길게.",
+      "reason": "짧은 재킷과 긴 검정 바지가 만나 다리가 길어 보여요. 안에 검정 티를 넣어 웜그레이 재킷만 눈에 들어와요.",
+      "tip": "티셔츠가 재킷 아래로 나오지 않게 바지 안에 넣고, 바지는 허리 위로 올려 입으세요.",
+      "pieces": [
+        {
+          "id": "item-20261103-ceindre-blazer",
+          "name": "세인드 와이드 라펠 크롭 블레이저 웜그레이 Free",
+          "brand": "CEINDRE",
+          "cat": "outer",
+          "color": "gray",
+          "imageKey": "aac15fd6"
+        },
+        {
+          "id": "item-20261114-basic-tee-black",
+          "name": "기본핏 무지 반팔 티셔츠 블랙",
+          "brand": "",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "c72e89c6"
+        },
+        {
+          "id": "item-20261114-woo-cargo",
+          "name": "우영미 22SS 블랙 벨트 디테일 카고 팬츠 (50)",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "black",
+          "imageKey": "1185a925"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-chrome-ring"
+      ],
+      "fragrance": "item-20261103-creed",
+      "image": "./assets/curated-look-114-flat-v1.webp"
+    },
+    {
+      "id": "edit-115",
+      "title": "크롭 재킷에 흰 셔츠와 흑청",
+      "group": "daily",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "셋업 재킷도 청바지랑 입으면 평일용이에요.",
+      "reason": "셋업으로 입던 크롭 재킷을 흑청과 나눠 입으면 훨씬 편해져요. 갈색 로퍼가 웜그레이와 잘 이어져요.",
+      "tip": "셔츠 단추 두 개를 풀고 밑단은 넣어 입으세요. 소매는 재킷 밖으로 조금 꺼내도 좋아요.",
+      "pieces": [
+        {
+          "id": "item-20261103-ceindre-blazer",
+          "name": "세인드 와이드 라펠 크롭 블레이저 웜그레이 Free",
+          "brand": "CEINDRE",
+          "cat": "outer",
+          "color": "gray",
+          "imageKey": "aac15fd6"
+        },
+        {
+          "id": "item-20261102-white-shirt",
+          "name": "화이트 포켓 셔츠 (브랜드 미상)",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "5ded0982"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-bibiang",
+      "image": "./assets/curated-look-115-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 봄 재킷 추천",
+        "url": "https://www.gqkorea.co.kr/?p=364975"
+      }
+    },
+    {
+      "id": "edit-116",
+      "title": "코치 재킷과 카고",
+      "group": "street",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "가슴의 하트만 빨갛게.",
+      "reason": "재킷의 빨간 하트가 유일한 색이라 나머지는 회색과 검정으로 비웠어요. 얇은 재킷이라 바람 부는 봄 저녁에 좋아요.",
+      "tip": "재킷은 열고 티셔츠는 밖으로 빼서 편하게 입으세요. 모자까지 쓰면 차림이 완성돼요.",
+      "pieces": [
+        {
+          "id": "item-20261029-19-humanmade",
+          "name": "휴먼메이드 코치 자켓 블랙 (HM27JK018)",
+          "brand": "HUMAN MADE",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "f4666d4c"
+        },
+        {
+          "id": "item-20261114-basic-tee-gray",
+          "name": "기본핏 무지 반팔 티셔츠 그레이",
+          "brand": "",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "f1f06652"
+        },
+        {
+          "id": "item-20261114-woo-cargo",
+          "name": "우영미 22SS 블랙 벨트 디테일 카고 팬츠 (50)",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "black",
+          "imageKey": "1185a925"
+        },
+        {
+          "id": "item-20261025-02-track",
+          "name": "발렌시아가 트랙 스니커즈 블랙 (43)",
+          "brand": "BALENCIAGA / 발렌시아가",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "5d391492"
+        }
+      ],
+      "addons": [
+        "item-20261103-cap",
+        "item-20261102-mm105"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-116-flat-v1.webp"
+    },
+    {
+      "id": "edit-117",
+      "title": "위아래 데님",
+      "group": "street",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "재킷도 바지도 바랜 검정 데님이에요.",
+      "reason": "위아래를 데님으로 맞추는 방식이 2027 봄여름 패션쇼에 많이 나왔어요. 둘 다 물 빠진 검정이라 한 벌처럼 보여요.",
+      "tip": "재킷은 데님 면으로 입으세요. 안에는 무늬 없는 검정 티가 가장 깔끔해요.",
+      "pieces": [
+        {
+          "id": "item-20261102-balenciaga-reversible",
+          "name": "발렌시아가 x 언더아머 리버서블 데님·바람막이 자켓",
+          "brand": "BALENCIAGA x Under Armour",
+          "cat": "outer",
+          "color": "charcoal",
+          "imageKey": "1817afc5",
+          "viewLabel": "AI 보정 · 데님 면",
+          "viewImageKey": "1817afc5"
+        },
+        {
+          "id": "item-20261114-basic-tee-black",
+          "name": "기본핏 무지 반팔 티셔츠 블랙",
+          "brand": "",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "c72e89c6"
+        },
+        {
+          "id": "item-20261102-photo-denim",
+          "name": "브랜드 미상 워싱 와이드 데님 흑청",
+          "brand": "브랜드 미상",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "3584e242"
+        },
+        {
+          "id": "item-20261103-shox",
+          "name": "나이키 샥스 R4 블랙 메탈릭 실버",
+          "brand": "NIKE",
+          "cat": "shoes",
+          "color": "silver",
+          "imageKey": "cc82d905"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-chrome-ring"
+      ],
+      "fragrance": "item-20261103-wood-salt",
+      "image": "./assets/curated-look-117-flat-v1.webp",
+      "idea": {
+        "name": "FashionUnited · 2027 봄여름 청청",
+        "url": "https://fashionunited.com/news/fashion/ss27-mens-double-denim-trend-prada-sacai-saul-nash-and-more/2026080873864"
+      }
+    },
+    {
+      "id": "edit-118",
+      "title": "바람막이에 셔츠와 슬랙스",
+      "group": "office",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "바람 부는 날 출근은 가볍게.",
+      "reason": "바람막이에 슬랙스를 맞추면 편하면서도 단정해요. 회색 셔츠 깃이 사무실 분위기를 지켜줘요.",
+      "tip": "바람막이 지퍼를 가슴까지 열어 셔츠 깃을 보이게 하세요. 가방은 각 잡힌 것으로 드세요.",
+      "pieces": [
+        {
+          "id": "item-20261103-noco-wind",
+          "name": "노셀코지 레인 하이넥 BK 바람막이 블랙 Free",
+          "brand": "NOCELCOZY",
+          "cat": "outer",
+          "color": "black",
+          "imageKey": "01882a13"
+        },
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261025-09-drmartens",
+          "name": "닥터마틴 1461 3홀 블랙 나파 (11838001)",
+          "brand": "DR. MARTENS / 닥터마틴",
+          "cat": "shoes",
+          "color": "black",
+          "imageKey": "12e8d8a8"
+        }
+      ],
+      "addons": [
+        "item-20261103-bag",
+        "item-20261102-ax2084"
+      ],
+      "fragrance": "item-20261103-le-labo",
+      "image": "./assets/curated-look-118-flat-v1.webp",
+      "idea": {
+        "name": "GQ 코리아 · 남자 봄 재킷 추천",
+        "url": "https://www.gqkorea.co.kr/?p=364975"
+      }
+    },
+    {
+      "id": "edit-119",
+      "title": "재킷 없이 가디건만",
+      "group": "daily",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "한낮에는 겉옷이 필요 없어요.",
+      "reason": "검정 가디건과 베이지 바지만으로 충분한 따뜻한 봄날 차림이에요. 갈색 로퍼가 둘 사이를 부드럽게 이어줘요.",
+      "tip": "가디건 윗단추를 풀어 흰 티를 보이고 소매는 살짝 걷으세요. 저녁 외출이면 겉옷을 챙기세요.",
+      "pieces": [
+        {
+          "id": "item-20261114-basic-tee-white",
+          "name": "기본핏 무지 반팔 티셔츠 화이트",
+          "brand": "",
+          "cat": "top",
+          "color": "white",
+          "imageKey": "b549b94c"
+        },
+        {
+          "id": "item-20261114-polo-cable-cardigan",
+          "name": "폴로 랄프 로렌 케이블 니트 가디건 블랙 (여성 XL)",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "black",
+          "imageKey": "29338206"
+        },
+        {
+          "id": "item-20261029-15-beigepants",
+          "name": "우영미 23SS 베이지 셋업 팬츠",
+          "brand": "WOOYOUNGMI",
+          "cat": "bottom",
+          "color": "beige",
+          "imageKey": "850341ad"
+        },
+        {
+          "id": "item-20261025-07-loafers",
+          "name": "STU 스웨이드 페니 로퍼 브라운",
+          "brand": "STU / 에스티유",
+          "cat": "shoes",
+          "color": "brown",
+          "imageKey": "05266c3c"
+        }
+      ],
+      "addons": [
+        "item-20261103-matin",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-bibiang",
+      "image": "./assets/curated-look-119-flat-v1.webp",
+      "idea": {
+        "name": "Ape to Gentleman · 2026 겨울 가이드",
+        "url": "https://www.apetogentleman.com/mens-winter-fashion/"
+      }
+    },
+    {
+      "id": "edit-120",
+      "title": "회색 셔츠에 무늬 베스트",
+      "group": "daily",
+      "seasonKey": "spring-fall",
+      "season": "봄",
+      "line": "셔츠가 회색이면 베스트가 덜 튀어요.",
+      "reason": "흰 셔츠보다 대비가 약해 보라 무늬가 차분하게 보여요. 회색 슬랙스와 올리브색 운동화도 톤이 낮아 편안해요.",
+      "tip": "셔츠 깃 단추를 잠그고 밑단은 베스트 아래로 조금만 보이게 하세요.",
+      "pieces": [
+        {
+          "id": "item-20261114-polo-oxford",
+          "name": "폴로 랄프 로렌 클래식핏 가먼트 다이 옥스포드 셔츠 퍼펙트 그레이",
+          "brand": "Polo Ralph Lauren",
+          "cat": "top",
+          "color": "gray",
+          "imageKey": "c54e0fb6"
+        },
+        {
+          "id": "item-20261103-vest",
+          "name": "스탠다드 저널 퍼플 패턴 니트 베스트",
+          "brand": "STANDARD JOURNAL",
+          "cat": "top",
+          "color": "purple",
+          "imageKey": "95bfb997"
+        },
+        {
+          "id": "item-20261102-gray-slacks",
+          "name": "무신사 스탠다드 그레이 슬랙스",
+          "brand": "MUSINSA STANDARD",
+          "cat": "bottom",
+          "color": "charcoal",
+          "imageKey": "ddd7153f"
+        },
+        {
+          "id": "item-20261103-nb996",
+          "name": "뉴발란스 996 그레이 올리브",
+          "brand": "New Balance",
+          "cat": "shoes",
+          "color": "green",
+          "imageKey": "fc462001"
+        }
+      ],
+      "addons": [
+        "item-20261103-backpack",
+        "item-20261102-mm211"
+      ],
+      "fragrance": "item-20261103-haystacks",
+      "image": "./assets/curated-look-120-flat-v1.webp"
     }
   ],
   "figureView": "neck-down"
