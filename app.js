@@ -102,7 +102,7 @@
  async function loadCuratedLooks(){
   if(!curatedEngine)return;
   const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),6000);
-  try{const res=await fetch('./curated-looks.json?v=20261114-wardrobe',{signal:ctrl.signal});if(!res.ok)throw Error('Unavailable');curatedLibrary=curatedEngine.parseLibrary(await res.text())}catch{curatedLibrary=[]}finally{clearTimeout(timer)}
+  try{const res=await fetch('./curated-looks.json?v=20261224-winter-spring',{signal:ctrl.signal});if(!res.ok)throw Error('Unavailable');curatedLibrary=curatedEngine.parseLibrary(await res.text())}catch{curatedLibrary=[]}finally{clearTimeout(timer)}
  }
  async function loadReferenceEdit(){
   if(!referenceEditEngine){recommendationMode='curated';return}
@@ -138,7 +138,7 @@
  function curatedTiles(list){return '<div class="curated-pieces">'+list.map(item=>'<button type="button" data-view-item="'+S(item.id)+'" data-view-photo="'+Math.max(0,itemPhotos(item).findIndex(p=>p.src===lookImage(item)))+'"><img loading="lazy" src="'+S(lookImage(item))+'" alt=""/><span>'+S(lookName(item))+'</span></button>').join('')+'</div>'}
  function curatedCard(rec,index){
   const photo=rec.image&&!failedModelImages.has(rec.id);
-  return '<article class="curated-card"><div class="curated-photo">'+(photo?'<button type="button" data-open-curated="'+S(rec.id)+'" aria-label="'+S(rec.title)+' 크게 보기"><img src="'+S(rec.image)+'" data-curated-image="'+S(rec.id)+'" width="800" height="1200" loading="lazy" alt="'+S(rec.title)+' · 얼굴을 제외한 AI 예상 착장"/></button>':curatedTiles(rec.items))+'<span class="curated-number">'+String(rec.number).padStart(2,'0')+'</span>'+(photo?'<span class="curated-ai-label">AI 예상 착장</span>':'')+'</div><div class="curated-copy"><p class="curated-kicker">'+S(curatedGroups[rec.group])+' / '+S(rec.season)+'</p><h3>'+S(rec.title)+'</h3><p>'+S(rec.reason)+'</p><details><summary>구성 아이템 · 입는 방법</summary>'+curatedTiles(rec.items)+'<p class="curated-tip">'+S(rec.tip)+'</p>'+(rec.addons.length?'<h4>함께 더해도 좋아요</h4>'+curatedTiles(rec.addons):'')+(rec.fragrance?'<button class="curated-fragrance" type="button" data-view-item="'+S(rec.fragrance.id)+'">향수 선택 · '+S(rec.fragrance.name)+' ↗</button>':'')+'<small class="curated-extra-note">추가 액세서리와 향수는 모델컷에 포함되지 않은 선택 아이템이에요. 향수는 코디 분위기에 맞춘 제안이에요.</small></details><button class="curated-save" type="button" data-save-outfit="'+index+'">기본 착장으로 기록하기 ↗</button></div></article>';
+  return '<article class="curated-card"><div class="curated-photo">'+(photo?'<button type="button" data-open-curated="'+S(rec.id)+'" aria-label="'+S(rec.title)+' 크게 보기"><img src="'+S(rec.image)+'" data-curated-image="'+S(rec.id)+'" width="800" height="1200" loading="lazy" alt="'+S(rec.title)+(curatedEngine.isFlat(rec)?' · 옷만 펼친 사진':' · 얼굴을 제외한 AI 예상 착장')+'"/></button>':curatedTiles(rec.items))+'<span class="curated-number">'+String(rec.number).padStart(2,'0')+'</span>'+(photo?'<span class="curated-ai-label">'+(curatedEngine.isFlat(rec)?'옷만 펼친 사진':'AI 예상 착장')+'</span>':'')+'</div><div class="curated-copy"><p class="curated-kicker">'+S(curatedGroups[rec.group])+' / '+S(rec.season)+'</p><h3>'+S(rec.title)+'</h3><p>'+S(rec.reason)+'</p>'+(rec.idea?'<p><a href="'+S(rec.idea.url)+'" target="_blank" rel="noopener noreferrer">참고 · '+S(rec.idea.name)+' ↗</a></p>':'')+'<details><summary>구성 아이템 · 입는 방법</summary>'+curatedTiles(rec.items)+'<p class="curated-tip">'+S(rec.tip)+'</p>'+(rec.addons.length?'<h4>함께 더해도 좋아요</h4>'+curatedTiles(rec.addons):'')+(rec.fragrance?'<button class="curated-fragrance" type="button" data-view-item="'+S(rec.fragrance.id)+'">향수 선택 · '+S(rec.fragrance.name)+' ↗</button>':'')+'<small class="curated-extra-note">'+(curatedEngine.isFlat(rec)?'':'추가 액세서리와 향수는 모델컷에 포함되지 않은 선택 아이템이에요. ')+'향수는 코디 분위기에 맞춘 제안이에요.</small></details><button class="curated-save" type="button" data-save-outfit="'+index+'">기본 착장으로 기록하기 ↗</button></div></article>';
  }
  function renderCuratedRecommendations(){
   $('#curated-groups').setAttribute('aria-label','코디 분위기');
@@ -146,14 +146,14 @@
   $('#curated-seasons').hidden=false;$('#curated-seasons').innerHTML=Object.entries(curatedSeasons).map(([key,label])=>'<button type="button" data-curated-season="'+key+'" aria-pressed="'+(key===curatedSeason)+'">'+label+' <small>'+curatedLibrary.filter(r=>r.seasonKey===key&&curatedEngine.resolve(r,ownedItems(items),modelEngine)).length+' LOOKS</small></button>').join('');
   $('#curated-groups').hidden=false;$('#curated-groups').innerHTML=Object.entries(curatedGroups).map(([key,label])=>'<button type="button" data-curated-group="'+key+'" aria-pressed="'+(key===curatedGroup)+'">'+label+'</button>').join('');
   $('#results-count').textContent=String(recommendations.length).padStart(2,'0')+' LOOKS';
-  $('#results-desc').textContent=curatedSeasons[curatedSeason]+' · '+recommendations.length+'가지 보유품 코디 / 전체 '+curatedLibrary.length+'가지. 색·소재·기장·레이어링을 고려했어요. 모델컷은 얼굴을 제외하고 보유품과 체형 정보를 참고한 AI 예상 착장이에요.'+(curatedSeason==='summer'?' 롤업 셔츠와 스카시 가디건은 냉방 실내·선선한 저녁용이에요.':curatedSeason==='winter'?' 울 코트 중심의 겹쳐 입기이며, 한파 장시간 야외에는 추가 보온이 필요해요.':'');
+  $('#results-desc').textContent=curatedSeasons[curatedSeason]+' · '+recommendations.length+'가지 보유품 코디 / 전체 '+curatedLibrary.length+'가지. 색·소재·기장·레이어링을 고려했어요. 모델컷은 얼굴을 제외하고 보유품과 체형 정보를 참고한 AI 예상 착장이고, 새 코디는 옷만 펼친 사진이에요.'+(curatedSeason==='summer'?' 롤업 셔츠와 스카시 가디건은 냉방 실내·선선한 저녁용이에요.':curatedSeason==='winter'?' 울 코트 중심의 겹쳐 입기이고 짧은 재킷은 덜 추운 날용이에요. 한파 장시간 야외에는 추가 보온이 필요해요.':'');
   $('#outfit-results').innerHTML=recommendations.length?recommendations.map(curatedCard).join(''):'<p class="outfit-empty">이 코디에 필요한 보유 아이템을 확인하지 못했어요. 전체 분위기를 선택하거나 옷장을 확인해주세요.</p>';
  }
  function openCuratedLook(id){
   if(id.startsWith('ref-edit-')){openReferenceEdit(id);return}
   $('#model-look-modal .dialog').classList.remove('reference-edit-dialog');
   const row=curatedLibrary.find(r=>r.id===id),rec=row&&curatedEngine.resolve(row,ownedItems(items),modelEngine);if(!rec||!rec.image)return;
-  $('#model-look-title').textContent=rec.title;$('#model-look-content').innerHTML='<img class="model-detail-photo" src="'+S(rec.image)+'" alt="'+S(rec.title)+' AI 예상 착장"/><p class="fine-print">얼굴을 제외한 AI 예상 착장입니다. 의류의 질감·로고·착용 핏은 실제와 다를 수 있어요.</p>'+curatedTiles(rec.items)+'<p>'+S(rec.tip)+'</p>';openModal('model-look-modal');
+  $('#model-look-title').textContent=rec.title;$('#model-look-content').innerHTML='<img class="model-detail-photo" src="'+S(rec.image)+'" alt="'+S(rec.title)+' '+(curatedEngine.isFlat(rec)?'옷만 펼친 사진':'AI 예상 착장')+'"/><p class="fine-print">'+(curatedEngine.isFlat(rec)?'옷장 속 옷 사진을 입는 순서대로 펼쳐 놓은 사진입니다. 실제로 입었을 때의 핏은 다를 수 있어요.':'얼굴을 제외한 AI 예상 착장입니다. 의류의 질감·로고·착용 핏은 실제와 다를 수 있어요.')+'</p>'+curatedTiles(rec.items)+'<p>'+S(rec.tip)+'</p>';openModal('model-look-modal');
  }
 
  function renderFeatured(){
@@ -163,10 +163,10 @@
   $('#feature-subtitle').textContent=look?.description||'옷을 등록하면 내 옷장 안에서 조합을 찾아드려요.';
   const curatedPhoto=look?.curated&&look.image&&!failedModelImages.has(look.id);
   $('#hero-own-board').classList.toggle('has-model',Boolean(curatedPhoto||look?.model&&!failedModelImages.has(look.model.id)));
-  $('#hero-own-board').innerHTML=curatedPhoto?`<figure class="ai-model-figure"><button type="button" data-open-curated="${S(look.id)}" aria-label="${S(look.title)} 크게 보기"><img src="${S(look.image)}" data-curated-image="${S(look.id)}" alt="${S(look.title)} · AI 예상 착장"/><span class="ai-model-badge">AI 예상 착장</span></button></figure>`:look?(modelPhoto(look)||outfitBoard(look)):'<div class="board-empty">내 옷을 등록해 주세요.</div>';
+  $('#hero-own-board').innerHTML=curatedPhoto?`<figure class="ai-model-figure"><button type="button" data-open-curated="${S(look.id)}" aria-label="${S(look.title)} 크게 보기"><img src="${S(look.image)}" data-curated-image="${S(look.id)}" alt="${S(look.title)} · ${curatedEngine.isFlat(look)?'옷만 펼친 사진':'AI 예상 착장'}"/><span class="ai-model-badge">${curatedEngine.isFlat(look)?'옷만 펼친 사진':'AI 예상 착장'}</span></button></figure>`:look?(modelPhoto(look)||outfitBoard(look)):'<div class="board-empty">내 옷을 등록해 주세요.</div>';
   $('#feature-items').innerHTML=(look?.items||[]).filter(item=>lookImage(item)).map(item=>`<img loading="lazy" src="${S(lookImage(item))}" title="${S(lookName(item))}" alt="${S(lookName(item))}"/>`).join('');
   const reasons=look?[`내 옷 ${ownedItems(items).length}개에서 선택`,look.missing.length?`${look.missing.map(cat=>categories[cat]).join(' · ')} 미등록 · 있는 옷만 조합`:'상의·하의·신발이 모두 있는 조합',`목적지 ${look.context.destination} · ${styleLabels[look.context.purpose]}`,look.model?'내 옷으로 만든 AI 예상 착장 · 실제 핏은 다를 수 있어요':'사진 속 제품은 모두 내 옷장 등록품']:['첫 옷을 추가해 보세요.'];
-  if(look?.curated){reasons[2]=`${curatedGroups[look.group]} · ${look.season}`;reasons[3]='얼굴을 제외한 AI 예상 착장 · 실제 체형과 핏은 다를 수 있어요';}
+  if(look?.curated){reasons[2]=`${curatedGroups[look.group]} · ${look.season}`;reasons[3]=curatedEngine.isFlat(look)?'옷장 속 옷만 펼친 사진 · 실제 핏은 다를 수 있어요':'얼굴을 제외한 AI 예상 착장 · 실제 체형과 핏은 다를 수 있어요';}
   if(look?.referenceEdit)reasons[2]=`${look.reference.person} · ${referenceEditEngine.kinds[look.reference.kind]}에서 출발`;
   $('#feature-reasons').innerHTML=reasons.map((reason,index)=>`<div><span>${['◈','＋','⌖','♡'][index]}</span><p>${S(reason)}</p></div>`).join('');
   $('#feature-prev').disabled=!look;$('#feature-next').disabled=!look;$('#feature-like').disabled=!look;
@@ -589,7 +589,7 @@
     const wear=pieces.filter(item=>item.cat!=='fragrance');
     const rowFits=row=>row.image&&!failedModelImages.has(row.id)&&row.pieces.length===wear.length&&row.pieces.every(p=>wear.some(item=>item.id===p.id&&(item.lookView||'')===(p.viewLabel||'')));
     const owned=ownedItems(items);
-    for(const row of curatedLibrary.filter(rowFits)){
+    for(const row of curatedLibrary.filter(row=>!curatedEngine.isFlat(row)&&rowFits(row))){
      const match=curatedEngine.resolve(row,owned,modelEngine);if(match?.image)return match.image;
     }
     for(const row of referenceEditLibrary.filter(rowFits)){
